@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00308561 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>국가정보자원관리원 광주센터_광주센터 보안통신인프라 운영·유지관리 사업(2027년~2028년) - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color=red>높음<br>RHEL·JBoss EWS·EAP·RHEV·OpenShift 운영 대상 명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>행정안전부 국가정보자원관리원 광주센터가 발주하는 보안·통신 인프라(네트워크·보안장비·공용클라우드·통합백업·통합스토리지 등) 운영 및 유지관리 사업</li>
+                    <li>중앙행정기관 정보시스템의 24시간×365일 무중단 서비스 제공 및 HW·SW 정기점검·장애처리·패치·업그레이드 등 전문 유지관리 체계 확보가 핵심 목적</li>
+                    <li>G-클라우드 자원풀 운영·유지관리, 보안장비(방화벽·WAF·IDS·IPS·서버보안 등), 네트워크장비(라우터·스위치·NMS·IP관리), 재해복구(DR)시스템, 빅데이터 로그분석시스템(nSIMS), 관제시스템(nTEMS) 등 포함</li>
+                    <li>가상머신 기반 업무시스템의 컨테이너 기반 전환, 동종·이기종 가상화SW 간 서비스 이관, Unix→x86 전환 지원 등 클라우드 전환 과업 포함</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 총 67,352,242천원 (1년차 33,676,121천원 / 2년차 33,676,121천원)</li>
+                    <li><strong>사업 기간</strong>: 2027.1.1. ~ 2028.12.31. (2년, 장기계속계약)</li>
+                    <li><strong>사업 범위</strong>: 광주센터 및 입주기관 보안·통신 인프라(네트워크·보안장비, 공용클라우드, 통합백업·스토리지, G-클라우드 네이티브, nSIMS·nTEMS·nTOPS 관제시스템, DR시스템 등) 운영·유지관리. 유지관리 대상 HW 3,946점, SW 39,896개(상용SW 31,374 / 공개SW 8,522)</li>
+                    <li><strong>계약 방식</strong>: 일반경쟁입찰 (협상에 의한 계약체결), 기술평가 90% / 가격평가 10%</li>
+                    <li><strong>주요 일정</strong>: 2026년 11월 제안요청 설명회 예정, 입찰공고·제안서 제출·기술평가·우선협상 대상자 선정 후 2027년 1월 사업 착수</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>발주기관</strong>: 행정안전부 국가정보자원관리원 광주센터</li>
+                    <li><strong>담당 부서</strong>: 광주센터 운영총괄과</li>
+                    <li><strong>과장</strong>: 김일용 / ☎ 062-604-0200 / FAX 062-604-0299</li>
+                    <li><strong>사무관</strong>: 강인경 / ☎ 062-604-0220</li>
+                    <li><strong>주무관(사업담당)</strong>: 최병선 / ☎ 062-604-0231</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>[기술 요구사항]</strong>
+                        <ul>
+                            <li>24시간×365일 무중단 운영·유지관리 체계 및 비상대응 체계 구축 (UPR-001~006)</li>
+                            <li>G-클라우드 운영·유지관리 및 개선: 가상화SW(VMware, OpenStack, OpenShift, K8s 등) 간 서비스 이관, 클라우드 네이티브(컨테이너·Pod·CI/CD) 운영 (UPR-021, UPR-022)</li>
+                            <li>공개SW(RHEL, JBoss EWS, JBoss EAP, Cubrid 등) 운영 안정성·성능 개선 및 기술지원 (POR-002 클라우드 공개SW 수행업무 명시)</li>
+                            <li>가상화SW(RHEV, OpenShift 등) 운영 안정성 및 성능 개선 기술지원 (POR-002 명시)</li>
+                            <li>보안분야 운영·유지관리: 방화벽·WAF·IDS/IPS·VPN·서버보안·DDoS 대응·엔드포인트 통합보안 등 (UPR-023)</li>
+                            <li>통신망·NMS·IP관리시스템·통신케이블 운영·유지관리 (UPR-024~027)</li>
+                            <li>빅데이터 로그분석시스템(nSIMS) 데이터 수집·분석·성능개선 및 관제시스템(nTEMS) 운영 (UPR-028~031)</li>
+                            <li>DR시스템 운영·유지관리 및 재해복구 모의훈련 (UPR-015, UPR-016)</li>
+                            <li>클라우드 전문인력: RHCVA, RHCSA, VMware, LPIC 등 자격증 1개 이상 보유 의무 (POR-002)</li>
+                            <li>지능형 클라우드 영역 인력: VMware, OpenStack, OpenShift, K8s 등 자격증 1개 이상 보유 (POR-002)</li>
+                            <li>Oracle DBMS 및 Broadcom VMware 제품 제3자 기술지원 전문업체 협력방안 제출 (UPR-014)</li>
+                            <li>OS·SW 취약점 패치, 예방점검(일상·특별·구조진단), 예비부품 확보 및 전진배치 (UPR-009, UPR-010)</li>
+                        </ul>
+                    </li>
+                    <li><strong>[구매·통합발주 S/W]</strong>: 본 사업은 운영·유지관리 용역 사업으로 별도 S/W 구매목록이 RFP에 명시되지 않음. 단, 유지관리 대상 SW로 상용SW 31,374개, 공개SW 8,522개(합계 39,896개)가 포함되어 있으며, 그 중 아래 Red Hat 제품이 운영·유지관리 대상으로 명시됨:
+                        <ul>
+                            <li>RHEL (Red Hat Enterprise Linux) - G-클라우드 전환 업무시스템에 적용된 공개SW 목록에 명시, 수량 미상(열람자료)</li>
+                            <li>JBoss EWS (JBoss Enterprise Web Server) - G-클라우드 전환 업무시스템 공개SW 목록에 명시, 수량 미상(열람자료)</li>
+                            <li>JBoss EAP (JBoss Enterprise Application Platform) - G-클라우드 전환 업무시스템 공개SW 목록에 명시, 수량 미상(열람자료)</li>
+                            <li>RHEV (Red Hat Enterprise Virtualization) - G-클라우드 가상화SW 목록에 명시, 수량 미상(열람자료)</li>
+                            <li>OpenShift - G-클라우드 가상화SW 목록에 명시, 수량 미상(열람자료)</li>
+                        </ul>
+                    </li>
+                    <li><strong>[인력 자격요건]</strong>: 클라우드 전문인력은 RHCVA, RHCSA 등 Red Hat 자격증 보유 의무 명시 (POR-002)</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>S/W 신규 구매 없음</strong>: 본 사업은 순수 운영·유지관리 용역으로 Red Hat S/W 신규 도입·납품·구독 갱신이 직접 발주 품목으로 명시되지 않음. 단, 기존 운영 중인 Red Hat 제품(RHEL, JBoss EWS, JBoss EAP, RHEV, OpenShift)에 대한 유지관리 과업이 명확히 포함되어 있어 간접적 기회는 존재함</li>
+                    <li><strong>경쟁·대체 가상화 플랫폼 명시</strong>: VMware(Broadcom VMware), OpenStack, K8s 등 경쟁·이기종 가상화SW가 운영 대상으로 명시되어 있으며, Oracle DBMS도 운영 대상 포함. 이기종 간 서비스 이관 과업도 포함되어 있어 Red Hat 단독 플랫폼 확장이 제한적</li>
+                    <li><strong>열람자료 비공개</strong>: 유지관리 대상 시스템 목록(별첨 1, 2)이 대외주의 열람자료로 공개되어 정확한 Red Hat 제품 수량·버전 사전 확인 불가 (광주센터 현장 방문 열람 필수)</li>
+                    <li><strong>공개SW 분류 혼재</strong>: RFP 내 RHEL, JBoss EWS, JBoss EAP 등이 "공개SW" 항목으로 분류되어 있어, SI 사업자가 커뮤니티판으로 대체 운영할 가능성 존재 (상용 구독 갱신 필요성 주장 시 반론 가능성 있음)</li>
+                    <li><strong>제3자 기술지원 허용</strong>: Oracle DBMS, Broadcom VMware에 한해 제3자 기술지원 전문업체 활용이 명시되어 있으나, Red Hat 제품에 대한 제3자 지원 가능성도 열려있어 직접 구독 계약을 우회할 위험 존재</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>RFP 내 Red Hat 상용 제품명 직접 명시 (높음 판정 근거)</strong>:
+                        <ul>
+                            <li><strong>RHEL (Red Hat Enterprise Linux)</strong>: POR-002 클라우드 공개SW 수행업무 표에 "G-클라우드 전환 업무시스템에 적용된 공개SW (RHEL, JBoss EWS, JBoss EAP, Cubrid 등) 운영 안정성 및 성능 개선"으로 명시</li>
+                            <li><strong>JBoss EWS (JBoss Enterprise Web Server)</strong>: 동일 표에 명시</li>
+                            <li><strong>JBoss EAP (JBoss Enterprise Application Platform)</strong>: 동일 표에 명시. JBoss EAP는 Red Hat 상용 WAS 제품으로 운영·유지관리 대상 확정</li>
+                            <li><strong>RHEV (Red Hat Enterprise Virtualization)</strong>: POR-002 클라우드 수행업무 표에 "G-클라우드시스템에서 운영 중인 가상화SW(RHEV, OpenShift 등) 운영 안정성 및 성능 개선"으로 명시</li>
+                            <li><strong>OpenShift</strong>: 동일 표에 명시. 클라우드 전문인력 자격요건에도 "OpenShift" 자격증 보유 의무 명시 (POR-002 지능형 클라우드 영역 인력 요건)</li>
+                        </ul>
+                    </li>
+                    <li><strong>RHCVA·RHCSA 자격증 보유 의무 명시</strong>: POR-002에서 클라우드 전문인력의 자격증으로 "RHCVA, RHCSA, HP·IBM CSA, VMware 가상화, LPIC 등 1개 이상 보유" 명시 → Red Hat 자격 인력 수요 발생, Red Hat 트레이닝/인증 연계 제안 가능</li>
+                    <li><strong>G-클라우드 네이티브 환경 (OpenShift/K8s 기반) 운영 과업</strong>: UPR-022에서 쿠버네티스 노드 최적화, CI/CD 파이프라인, 컨테이너·Pod 모니터링 등 클라우드 네이티브 운영 과업 명시 → OpenShift 기반 운영 확장 제안 기회</li>
+                    <li><strong>가상머신→컨테이너 전환 지원 과업</strong>: 사업 범위에 "가상머신 기반 업무시스템의 컨테이너 기반으로 전환" 명시 → OpenShift 컨테이너 플랫폼 확장·전환 제안 가능</li>
+                    <li><strong>이기종 가상화SW 간 서비스 이관 지원</strong>: B존·S존 폐쇄, 가상화SW 라이선스 정책 변경에 따른 이관 지원 → VMware EOS 대응으로 RHEV/OpenShift 전환 윈백 제안 기회</li>
+                    <li><strong>기존 운영 중인 Red Hat 제품 구독 갱신 기회</strong>: RHEL, JBoss EWS, JBoss EAP, RHEV, OpenShift가 현재 G-클라우드에서 운영 중으로 확인됨 → 사업기간(2027~2028년) 중 구독 만료 도래 시 SI 사업자를 통한 갱신 또는 직접 계약 추진 가능</li>
+                    <li><strong>공개SW 운영 전문인력 투입 과업</strong>: G-클라우드 운영 중인 공개SW(RHEL, JBoss EWS, JBoss EAP 등)에 대한 제품보완(설치·패치·업데이트·업그레이드), 장애예방·장애조치 기술지원 과업 명시 → Red Hat 기술지원 계약(TCS, Subscription) 연계 가능</li>
+                    <li><strong>Ansible Automation Platform 제안 여지</strong>: PMR-001에서 AX(AI·자동화 체계 전환) 지원 과업 명시, 운영 자동화·표준화 추진 → Ansible Automation Platform 도입 제안 가능</li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
