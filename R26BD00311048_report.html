@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00311048 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>중소벤처기업진흥공단_차세대 통합정보시스템 구축 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>OS 미지정·컨테이너 배포 명시, RH 상용 제품 미명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>중소벤처기업진흥공단(중진공)의 정책자금 관련 업무 시스템을 전면 재구축하는 차세대 통합정보시스템 구축 사업</li>
+                    <li>분절 운영 중인 자금지원·대출관리·채권관리 워크플로우를 재설계하여 정책자금 전 주기 통합 프로세스로 전환</li>
+                    <li>AI 기술(RAG, LLM, OCR/VLM) 도입을 통해 심사·검토 업무의 처리 오류 감소 및 표준화된 의사결정 체계 마련</li>
+                    <li>부서별로 흩어진 데이터를 통합하여 전사적 데이터 기반 행정 체계 구축 (데이터허브 구축 포함)</li>
+                    <li>대외 연계관리를 통합 연계 서버(ESB) 기반으로 표준화하여 운영 효율성 개선</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 4,348,260,000원 (부가세 포함) 이내 (2027 회계연도 예산 기준, 2026년 12월 최종 확정 예정으로 변경 가능)</li>
+                    <li><strong>사업 기간</strong>: 계약체결일로부터 300일 이내</li>
+                    <li><strong>사업 범위</strong>:
+                        <ul>
+                            <li>세부과제 ①: 통합정보시스템 구축 — 업무 재설계(자금지원·대출관리·채권관리 워크플로우), 정책자금 AI전환(법원문서 OCR, AI 어시스턴트 연계), 핵심기능 고도화</li>
+                            <li>세부과제 ②: 데이터허브 구축 — 서류수집 자동화, 대외연계 표준화(ESB 구축, API 게이트웨이, 연계 이관)</li>
+                            <li>공통: 시스템·요구사항 분석, 업무 프로세스 설계, 마이그레이션, 정합성 검증, 단위·통합·성능·부하 테스트, 서비스 전환·안정화, 보안 취약점 점검, 정보시스템 감리, 개인정보 영향평가, 기술이전 및 교육, 사업관리</li>
+                            <li>화면 전환 대상: 자금지원 단순화면 약 250개, 대출관리 단순화면 약 250개, 채권관리 단순화면 약 200개</li>
+                            <li>대외연계: 연계서버 23식, 대상기관 45개, 연계항목 63개 전환·이관</li>
+                        </ul>
+                    </li>
+                    <li><strong>주요 일정</strong>:
+                        <ul>
+                            <li>M: 사업 착수, 사업계획 수립</li>
+                            <li>M1~M2: 구축사업 착수 준비</li>
+                            <li>M1~M3: 시스템 분석 (업무 프로세스·요구사항 분석)</li>
+                            <li>M2~M4: 업무 프로세스 설계, 개발 기능 정의</li>
+                            <li>M3~M8: 세부과제 ①② 동시 구축 (통합정보시스템 + 데이터허브)</li>
+                            <li>M7~M8: 마이그레이션, 정합성 검증</li>
+                            <li>M7~M9: 단위·통합·성능·부하 테스트</li>
+                            <li>M8~M9: 서비스 전환·안정화, 보안 취약점 점검</li>
+                            <li>M1~M9: 사업관리, 감리, 개인정보 영향평가, 기술이전·교육, 산출물 작성</li>
+                        </ul>
+                    </li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>담당 부서</strong>: 중소벤처기업진흥공단 ICT운영실</li>
+                    <li><strong>관리자</strong>: 최은진 팀장 / 전화: 055-751-9461 / 이메일: chansol@kosmes.or.kr</li>
+                    <li><strong>담당자</strong>: 정재욱 과장 / 전화: 055-751-9527 / 이메일: maru@kosmes.or.kr</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>기술 요구사항 (주요 항목)</strong>:
+                        <ul>
+                            <li>전자정부 표준프레임워크(eGovFramework) 필수 적용, Java 개발 우선, JAVA OPEN JDK 최신 패치버전 사용</li>
+                            <li>컨테이너 기반 배포(컨테이너 이미지 단위), CI/CD 파이프라인, 정적분석 도구 CI 연동</li>
+                            <li>AI 서비스: RAG(검색증강생성), LLM 연계, AI 게이트웨이 경유, 프롬프트 관리, XAI, 환각 방지</li>
+                            <li>법원문서 OCR/VLM 기반 자동 등록·입력</li>
+                            <li>REST API 우선, OpenAPI 3.x, API 게이트웨이(외부용·내부용 분리) 경유 필수</li>
+                            <li>OAuth2·JWT·mTLS 인증, TLS 암호화</li>
+                            <li>ESB: 직접개발 우선, 상용 도입 시 중진공 협의 필요</li>
+                            <li>고가용성(HA, Active-Active) 이중화, 동시접속자 최소 1,000명, 연계 건당 5초 이내 처리</li>
+                            <li>LLM TTFT 3초 이내, RAG 벡터검색 1초 이내, 온라인 쿼리 단순조회 0.01초·복잡조회 1초 이내</li>
+                            <li>24시간 365일 운영 가용성, ISO/IEC 25010 기반 품질관리</li>
+                            <li>국정원 보안평가 기준 준수, 시큐어코딩, 취약점 진단·조치, DB 접근 제한, 감사추적</li>
+                            <li>벤더 락인 배제 원칙(COR-002, 기능-001): 개방형 표준 및 범용 기술 우선, 대체 가능성 설계서 명시 필수</li>
+                            <li>오픈소스 GPL 계열 라이선스 공개의무 전이 방지</li>
+                            <li>IaaS 클라우드 적용, CSAP 인증 서비스 활용, PaaS·SaaS 미적용</li>
+                            <li>SSO: 내부는 중진공 지정 방식, 외부는 중기부 통합플랫폼 OIDC 적용 가능하도록 설계</li>
+                            <li>KRDS(대한민국 정부 디자인시스템) 적용, K-SIGNAL 조기경보 모델 연동</li>
+                            <li>데이터 보관주기 최소 21일 이상 (데이터허브 내)</li>
+                            <li>안정화 기간 최소 3개월, 하자보수 1년, 하도급 50% 초과 불가</li>
+                            <li>PM 10년 이상 개발 실무경험, PL 7년 이상, 팀원 5년 이상</li>
+                        </ul>
+                    </li>
+                    <li><strong>통합발주(명시된) S/W 목록</strong>:
+                        <ul>
+                            <li>Oracle DBMS Standard: 1식 (대외연계 DB 전용 신규 서버용, 명시적 신규 도입)</li>
+                            <li>ESB 상용 소프트웨어: 도입 여부 중진공과 협의 후 결정 (자체개발 우선, 상용은 부득이한 경우에 한함, 제품명·수량 미확정)</li>
+                            <li>기타 상용 S/W: 제안사가 중진공과 협의하여 도입 가능 (도입 시 제품명·버전·라이선스·수량·기술지원 기간·갱신비용 목록 제출 필요, 현재 미확정)</li>
+                        </ul>
+                    </li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>RHEL 명시 없음</strong>: 현행 OS로 Linux CentOS, Rocky Linux, Windows, Unix가 명시되어 있으며, RHEL(Red Hat Enterprise Linux)은 현행 환경에 전혀 명시되지 않음</li>
+                    <li><strong>경쟁·대체 OS 명시</strong>: 현행 운영체제로 Rocky Linux(RHEL 대체 무상 배포판) 및 CentOS가 명시되어 있어 RHEL 신규 도입 필요성 설명에 추가 노력 필요</li>
+                    <li><strong>벤더 락인 배제 원칙</strong>: COR-002 및 기능-001에 "특정 벤더·기술 과도 종속 금지", "벤더 락인 배제, 대체 가능성 설계서 명시" 명시 — Red Hat 상용 구독 제품 도입 시 이 원칙과의 충돌 가능성</li>
+                    <li><strong>OpenShift·Ansible 미명시</strong>: 컨테이너 기반 배포가 요구되지만 OpenShift, Kubernetes, Ansible 등 특정 플랫폼이 명시되지 않음. 상용 컨테이너 플랫폼보다 자체 구성 선호 가능성 존재</li>
+                    <li><strong>ESB 직접개발 우선 원칙</strong>: ESB는 직접개발을 우선하고, 상용 소프트웨어 도입은 부득이한 경우에 한해 중진공과 협의하도록 명시 — Red Hat Fuse/AMQ 등 상용 미들웨어 도입 근거 확보 어려움</li>
+                    <li><strong>PaaS 미적용</strong>: 기술적용계획표에서 PaaS가 미대상으로 명시되어 OpenShift 클라우드 플랫폼 형태의 제안 근거 제한</li>
+                    <li><strong>구체적 RH 제품 발주 없음</strong>: 명시적으로 발주 품목으로 지정된 Red Hat 상용 제품이 전혀 없음</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>컨테이너 기반 배포 명시</strong>: 인터페이스 요구사항(SIR)에 "컨테이너 이미지 단위 배포" 명시 — OpenShift Container Platform 제안 근거로 활용 가능</li>
+                    <li><strong>CI/CD 파이프라인 요구</strong>: CI/CD 파이프라인 및 정적분석 도구 CI 연동 요구 — OpenShift Pipelines, Ansible Automation Platform 자동화 기능 연계 제안 가능</li>
+                    <li><strong>OS 이식성 요건(Linux 포함)</strong>: 품질 요구사항(QUR)에 "Linux, Unix, Windows Server 등 모두 이식 가능"을 명시 — RHEL을 표준 Linux 플랫폼으로 제안 가능</li>
+                    <li><strong>고가용성(HA) 및 Active-Active 이중화 요구</strong>: RHEL HA 클러스터링, OpenShift 고가용성 아키텍처의 강점과 직결되는 요구사항</li>
+                    <li><strong>AI 서비스 인프라 요구</strong>: RAG, LLM 연계, AI 게이트웨이 등 AI 워크로드 인프라 요구 — Red Hat OpenShift AI(RHOAI) 및 RHEL AI 제안 여지</li>
+                    <li><strong>보안 강화 요구</strong>: 국정원 보안평가 기준 준수, 시큐어코딩, 취약점 진단 등 엄격한 보안 요건 — RHEL의 SELinux, OpenShift ACS(Advanced Cluster Security) 강점 어필 가능</li>
+                    <li><strong>API 게이트웨이·ESB 구축 필요</strong>: 외부용·내부용 API 게이트웨이 분리 구성 및 ESB 구축 필요 — Red Hat 3scale API Management, AMQ Streams(Kafka) 제안 여지 (단, 중진공 협의 필요)</li>
+                    <li><strong>기타 상용 S/W 협의 도입 가능</strong>: "기타 상용 S/W는 제안사가 중진공과 협의하여 도입 가능"으로 명시 — Red Hat 제품을 협의 대상으로 포함하여 제안 가능</li>
+                    <li><strong>RFP 내 Red Hat 제품명 명시 현황</strong>: RHEL, OpenShift, Ansible, JBoss 등 Red Hat 상용 제품명은 RFP 어디에도 품목으로 명시되지 않음 (제안 가능 근거는 기술 요건 부합 가능성에 의존)</li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
