@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00314075 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>방송미디어통신위원회_정보시스템 통합유지관리 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>Linux·SW 유지관리 대상이나 RH 제품명 미명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>방송미디어통신위원회의 정보시스템(서버, 네트워크, 보안장비, 상용SW, 사무기기 등)을 통합 위탁 운영·유지관리하는 사업</li>
+                        <li>행정업무의 원활한 지원을 위한 신속한 장애 복구체계 마련 및 일원화된 관리체계 확립</li>
+                        <li>홈페이지(누리집) 콘텐츠 지속 개선을 통한 정책홍보 활성화</li>
+                        <li>온나라 시스템, 업무포털(온AI 등) 운영 및 연계·연동 지원</li>
+                        <li>정보자원관리시스템(IRM) 자원관리 및 DB 품질진단 지원</li>
+                        <li>통합 유지관리 표준 프로세스 확립 및 보안 강화</li>
+                        <li>2027년 세종시 기관 이전 및 국정자원 대전센터 서버Zone 이관 관련 기술지원 포함</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 총 7.2억원 (2027년 3.6억원, 2028년 3.6억원, VAT 포함)</li>
+                        <li><strong>사업 기간</strong>: 2027년 1월 1일 ~ 2028년 12월 31일 (2년, 장기계속계약)</li>
+                        <li><strong>사업 범위</strong>: ① 시스템 운영 부문 (서버 9식, 네트워크·보안장비 75식, 상용/개발SW 24식, PC·프린터 등 사무기기 1,691식, 기반시설 3식), ② 홈페이지 유지관리 부문 (국문·영문 대표 홈페이지), ③ 지원 부문 (업체 간 협력, 기술지원 및 교육) / 총 대상 1,802식</li>
+                        <li><strong>계약 방법</strong>: 제한경쟁입찰 (협상에 의한 계약, 기술 90% / 가격 10%), 중소기업자만 입찰 가능 (20억 미만)</li>
+                        <li><strong>주요 일정</strong>: 2026년 공고 예정 → 2027년 1월 1일 사업 착수 → 착수 후 10일 이내 착수보고서 제출 → 매월 월간보고 → 반기 실적보고 → 2028년 12월 31일 완료</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>수요기관</strong>: 방송미디어통신위원회</li>
+                        <li><strong>사업 관리자 (담당부서)</strong>: 혁신기획담당관 (행정데이터팀) / 연락처: 02-2110-1441</li>
+                        <li><strong>사업 담당자 (시스템·홈페이지 등)</strong>: 혁신기획담당관 / 연락처: 02-2110-1441</li>
+                        <li><strong>정보보안 분야 담당자 (방화벽 등)</strong>: 감사담당관 / 연락처: 02-2110-1367</li>
+                        <li><strong>제안 관련 문의처</strong>: 방송미디어통신위원회 행정데이터팀 (정보화담당)</li>
+                        <li>※ 이메일 주소는 RFP에 별도 명시되지 않음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[핵심 기술·비즈니스 요구사항]</strong>
+                            <ul>
+                                <li>상주 인력 4명 이상 구성: 정보시스템 운영관리 1명, 네트워크/보안장비 운영관리 1명, PC 유지관리 1명, 홈페이지 운영관리 1명 (각 유사경력 3년 이상)</li>
+                                <li>24시간 365일 장애 대응 체계 운영 (장애 접수 후 2시간 내 도착, 4시간 내 복구 완료)</li>
+                                <li>온나라 시스템, 업무포털(온AI) 등 헬프데스크 운영 및 연계·연동 기술지원</li>
+                                <li>서버, 네트워크, 보안장비, PC, 프린터 등 전산장비 통합 유지관리</li>
+                                <li>홈페이지(국문·영문) 콘텐츠 개선, 반응형 웹 구현, 웹접근성 인증마크 갱신</li>
+                                <li>정기점검(월·분기), 수시점검, 취약점 조치 및 보안관리</li>
+                                <li>IRM(정보자원관리시스템) 정보자원 현행화 및 EA 운영 지원</li>
+                                <li>DBMS(Cubrid 등) 쿼리 개선 및 웹 성능 최적화 (페이지 로딩 3초 이내)</li>
+                                <li>2027년 세종시 이전 및 국정자원 대전센터 서버Zone 이관 AP 기술지원</li>
+                                <li>SSL 인증서 교체, 웹접근성 인증(WA·MA) 갱신 비용 계약상대자 부담</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 통합발주 대상]</strong>
+                            <ul>
+                                <li>상용SW 유지관리 대상 (MAR-014, 직접 명시된 목록):
+                                    <ul>
+                                        <li>Cool-filter 2.6.9 (게시판필터링) - 4식</li>
+                                        <li>웹트랜즈(Webtrends) (웹로그분석) - 1식</li>
+                                        <li>SynapDocumentViewer2016 (첨부파일 바로보기) - 1식</li>
+                                        <li>와이즈넛 Search Formula 1 (검색엔진) - 1식</li>
+                                    </ul>
+                                </li>
+                                <li>※ 상용SW 및 시스템SW 세부 현황(별첨)은 보안서약서 제출 후 열람 가능하며, RFP 본문에는 공개하지 않음</li>
+                                <li>※ 신규 S/W 구매·납품 항목은 명시되지 않으며, 본 사업은 기존 시스템에 대한 운영·유지관리 용역 중심임</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>신규 S/W 납품·구독 항목 없음</strong>: 본 사업은 기존 정보시스템에 대한 통합 운영·유지관리 용역 사업으로, 신규 상용SW 구매·납품·구독 갱신 항목이 RFP 본문에 명시되어 있지 않음</li>
+                        <li><strong>별첨 SW 목록 비공개</strong>: 유지관리 대상 상용SW 및 시스템SW의 전체 목록은 보안서약서 제출 후 담당자 입회 하에만 열람 가능하며, RFP 공개 본문에는 Red Hat(RHEL, JBoss EAP, OpenShift 등) 상용 제품명이 단 한 건도 명시되어 있지 않음</li>
+                        <li><strong>경쟁 제품 명시 없음</strong>: Ubuntu, Rocky Linux, Oracle Linux, VMware 등 경쟁 제품도 명시되어 있지 않아 경쟁 환경 판단 불가</li>
+                        <li><strong>중소기업 참여 제한 사업</strong>: 20억 미만 사업으로 대기업·중견기업 참여 불가 (소프트웨어 진흥법 제48조). Red Hat이 직접 입찰 불가하며, 협력 SI를 통한 간접 참여만 가능</li>
+                        <li><strong>운영체제 미지정</strong>: 기술적용계획표에 "Linux" 항목이 일반 기술 표준으로 언급되나, RHEL 등 특정 상용 제품명은 명시되지 않음</li>
+                        <li><strong>DBMS</strong>: 홈페이지 운영 DBMS로 Cubrid가 명시되어 있어 Oracle/PostgreSQL 등 환경 추정 가능하나, Red Hat 관련 DB 제품 적용 여지는 낮음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 내 Red Hat 상용 제품 명시 없음</strong>: RHEL, JBoss EAP, OpenShift, Ansible 등 Red Hat 상용 제품명은 RFP 공개 본문에 명시되지 않음</li>
+                        <li><strong>Linux 서버 운영 환경 가능성</strong>: 기술적용계획표에 서버용 운영체제로 "UNIX", "Windows Server", "Linux"가 나란히 명시되어 있어, 현행 서버 운영 환경에 Linux 계열 OS가 포함되어 있을 가능성이 있음. RHEL 제안 여지 존재</li>
+                        <li><strong>별첨 SW 목록 비공개로 인한 불확실성</strong>: 유지관리 대상 상용SW 24식 및 시스템SW 목록이 비공개로 처리되어 있어, 현행 시스템에 RHEL, JBoss EAP 등 Red Hat 상용 제품이 포함되어 있을 가능성을 배제할 수 없음. 보안서약서 제출 후 별첨 열람을 통해 확인 필요</li>
+                        <li><strong>서버 9식 운영 대상 존재</strong>: 서버 9식에 대한 OS 및 미들웨어 유지관리가 포함되어 있어, 실제 운영 환경 확인 시 RHEL 또는 JBoss EAP 도입 여지 파악 가능</li>
+                        <li><strong>Java/JSP 기반 웹 환경</strong>: 홈페이지 운영 환경이 JSP, Java, Apache 기반으로 명시되어 있어, JBoss EAP 또는 Ansible Automation Platform을 통한 자동화·패치 관리 제안 가능성이 있음</li>
+                        <li><strong>취약점 관리 및 보안 강화 수요</strong>: 서버 및 보안시스템 취약점 진단, 위협 분석, 패치 관리 등 보안 강화 요구사항이 명시되어 있어, Ansible Automation Platform 기반 자동화 패치 관리 제안 여지 존재</li>
+                        <li><strong>영업 액션</strong>: 보안서약서 제출 후 별첨(유지관리 대상 SW 목록) 열람을 통해 현행 Red Hat 제품 운영 여부를 반드시 확인하고, 구독 갱신 또는 신규 제안 기회를 탐색할 것을 권고</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
