@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00314733 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>국회사무처_국회AI의정지원플랫폼 구축 2단계 사업 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>컨테이너 플랫폼(K8s 기반) 신규 도입, Red Hat 상용 제품명 미명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>국회AI의정지원플랫폼의 언어모델 업그레이드(추론형 생성형 AI 모델 적용)를 통해 답변 품질 및 정확성 향상</li>
+                        <li>국회빅데이터 고도화: 분산 저장된 데이터를 예·결산, 국정감사 등 주제별 복합 분류 체계로 재구성하여 입체적 분석 기반 마련</li>
+                        <li>국회 직원 대상 바이브 코딩(Vibe Coding) 개발 환경 구축: 직원이 AI 도구를 직접 개발·공유하는 직원 참여형 AI 업무혁신 활성화</li>
+                        <li>GPU 서버 추가 도입, 바이브 코딩 서버(2식) 도입 및 필수 소프트웨어 도입</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 1,553,880,000원 (부가가치세 포함, 약 15.5억 원)</li>
+                        <li><strong>사업 기간</strong>: 계약 후 150일 (M~M+4개월, 약 5개월)</li>
+                        <li><strong>사업 범위</strong>: ① 국회AI의정지원플랫폼 언어모델 업그레이드 및 국회빅데이터 고도화 ② 국회 AI 바이브 코딩 개발 환경 구축 ③ GPU 서버·워크스테이션·바이브 코딩 서버 등 인프라 도입 ④ 컨테이너 플랫폼·VDI·서버보안 등 필수 SW 도입</li>
+                        <li><strong>주요 일정</strong>: 구축환경 분석(M) → 설계(M~M+1) → 구축(M+1~M+3) → 테스트 및 검사(M+3~M+4) → 서비스 개시 및 안정화(M+4) → 착수/완료 보고회</li>
+                        <li><strong>사업자 선정 방식</strong>: 제한경쟁입찰 / 협상에 의한 계약 (중소기업 제한, 20억 미만)</li>
+                        <li><strong>평가 비율</strong>: 기술평가 90% (정성 85점, 정량 5점) + 가격평가 10%</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>수요기관</strong>: 국회사무처 기획조정실</li>
+                        <li><strong>사업담당자</strong>: 조일현 / 디지털정책담당관실 / TEL: 02-6788-3882</li>
+                        <li><strong>검사담당자</strong>: 김종남 / 디지털운영담당관실 / TEL: 02-6788-3056</li>
+                        <li><strong>이메일</strong>: RFP 내 미기재</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[기술 요구사항]</strong>
+                            <ul>
+                                <li>GPU 서버(BF16/FP16 800TFLOPS급 GPU×4, HBM3e 141GB↑) 1식 도입 — 언어모델 업그레이드용 인프라</li>
+                                <li>테스트 워크스테이션 2식 도입 — 200B급 언어모델 테스트 환경</li>
+                                <li>바이브 코딩 서버(2.5GHz 32Core×2, 512GB) 2식 도입</li>
+                                <li>L4 스위치 2식 도입 — 바이브 코딩 존 FLB 구성</li>
+                                <li>생성형 AI 언어모델 업그레이드: 추론형 모델 적용, 오픈 언어모델 라이선스 준수, 국회 데이터 기반 정량·정성 평가</li>
+                                <li>국회빅데이터 주제별 복합 분류 체계 구현 (예·결산, 국정감사 등 주제별 복합 선택 검색)</li>
+                                <li>바이브 코딩 개발 환경: AI 코딩도구·IDE·VDI·Git 형상관리 통합 환경, 쿠버네티스 기반 컨테이너 실행환경</li>
+                                <li>컨테이너 플랫폼: 쿠버네티스 기반, GS인증 1등급, CNCF 인증, 오프라인(폐쇄망) 설치 지원, 오토스케일링·롤링업데이트·롤백 기능</li>
+                                <li>VDI(데스크탑 가상화): 20 User 이상 동시 생성 라이선스, Active Directory 연동, 보안기능확인서 또는 CC인증 제품</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W — 통합발주 품목 (ECR-09)]</strong>
+                            <ul>
+                                <li>생성형 AI 플랫폼 라이선스 증설: 1식 (GPU 서버 1대 규격 기준 증설)</li>
+                                <li>서버보안 Agent SW 증설: 3개 (계정별 서버 접근 및 권한 통제)</li>
+                                <li>컨테이너 플랫폼 S/W (쿠버네티스 기반): 1식 (바이브 코딩 배포 환경, GS인증 1등급 필수)</li>
+                                <li>가상 데스크탑 S/W (VDI): 1식, 20 User 이상 (바이브 코딩 가상 데스크탑 환경)</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W — SW 직접구매 품목 (ECR-12, 조달청 디지털서비스몰)]</strong>
+                            <ul>
+                                <li>서버 OS (Windows Server 2025 Standard, 2Core): 32개</li>
+                                <li>서버 모니터링 (Polestar EMS 8): 3개</li>
+                                <li>로그 수집 (eyeCloudSIM v3.1): 3개</li>
+                                <li>통합보안관리 (SPiDER SOAR v2.0): 1개</li>
+                                <li>서버백신 AhnLab V3 Net for Windows Server: 2개</li>
+                                <li>서버백신 AhnLab V3 Net for Linux Server: 4개</li>
+                                <li>서버 OS 백업 (Acronis Cyber Protect 15): 4개</li>
+                                <li>DBMS 관리·분석 (Toad For Oracle v16.0, Base Edition): 1개</li>
+                            </ul>
+                        </li>
+                        <li><strong>[보안 요구사항]</strong>: 보안취약점 점검·조치, 국회 정보보호 규정 준수, 개인정보보호법 준수, 시큐어코딩, SSL 구간 암호화 적용</li>
+                        <li><strong>[기타]</strong>: 하자보수 12개월, 착수 후 150일 완료, 중소기업 참여 사업(대기업 제한)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>Red Hat 상용 제품명 미명시</strong>: RFP 전체에 RHEL, OpenShift, Ansible, JBoss, Satellite 등 Red Hat 상용 제품명이 품목으로 명시되지 않음</li>
+                        <li><strong>서버 OS 직접구매 품목: Windows Server 2025 확정</strong>: ECR-12 직접구매 품목에 서버 OS로 "Windows Server 2025 Standard, 2Core 32개"가 명시되어 있어, VDI 서버 운영체제는 Windows로 확정됨 → 해당 32개 OS 라이선스에 RHEL 제안 불가</li>
+                        <li><strong>컨테이너 플랫폼 GS인증 1등급 조건</strong>: ECR-10에서 "GS인증 1등급" 획득 제품 제안 의무화 — OpenShift(OCP)는 국내 GS인증 1등급 미보유 가능성이 높아 직접 제안이 어려울 수 있음 (파트너사 국산 K8s 플랫폼 OEM 등 우회 필요)</li>
+                        <li><strong>생성형 AI 플랫폼은 기존 시스템 호환 조건</strong>: 생성형 AI 플랫폼 증설은 기존 플랫폼과 동일 제품 증설로 국가계약법 시행규칙 제84조 제2항 제1호(타 제품 도입 시 기존 정보시스템과 호환 불가)를 사유로 통합발주 처리됨 → 신규 플랫폼 교체 제안 불가</li>
+                        <li><strong>서버보안 Agent SW</strong>: 기존 국회사무처 운영 중인 중앙관리서버와 연동 조건 명시 → 타사 보안 제품으로 고정 가능성 높음</li>
+                        <li><strong>서버백신(Linux)</strong>: AhnLab V3 Net for Linux Server 4개 직접구매로 명시 확정 → 별도 RHEL용 보안 SW 추가 제안 여지 없음</li>
+                        <li><strong>중소기업 사업 (20억 미만)</strong>: Red Hat 직접 입찰 불가, SI 파트너사 통해 간접 참여 필요</li>
+                        <li><strong>경쟁 OS 명시</strong>: JBoss, WildFly, CentOS, Ubuntu, Rocky Linux 등 경쟁·커뮤니티 제품 미언급 — 단, Windows Server가 OS로 확정 명시됨</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>컨테이너 플랫폼 S/W 1식 신규 도입 (통합발주)</strong>: ECR-09·ECR-10에서 "쿠버네티스 기반 컨테이너 플랫폼" 신규 1식 통합발주 — OpenShift Container Platform(OCP) 또는 OCP 기반의 GS인증 파트너 솔루션 제안 검토 가능. CNCF 호환 인증, 오프라인 설치 지원, 오토스케일링, 멀티 클러스터 관리 등 OCP 강점과 요구사항 일치</li>
+                        <li><strong>바이브 코딩 서버 OS (엔터프라이즈 운영체제)</strong>: ECR-04(GPU 서버), ECR-06(바이브 코딩 서버)에 "엔터프라이즈 운영체제 포함" 명시 — RHEL(Red Hat Enterprise Linux) 번들 제안 가능 (서버 납품 패키지로 포함 시). AI·GPU 워크로드에 최적화된 RHEL AI 관련 기능 강점</li>
+                        <li><strong>워크스테이션 OS</strong>: ECR-05(워크스테이션 2식)에도 "운영체제 포함" 명시 — RHEL 제안 가능</li>
+                        <li><strong>Ansible Automation Platform</strong>: 쿠버네티스 클러스터 자동화 구성, GPU 서버 인프라 초기 설정 자동화, 보안 패치 자동화 등에 Ansible 활용 제안 가능 (추가 제안 형태)</li>
+                        <li><strong>Quay / 컨테이너 레지스트리</strong>: 바이브 코딩 환경에서 개발 산출물(컨테이너 이미지) 배포·공유 기능 요구(FUN-07) — Quay 또는 OCP 내장 레지스트리 활용 제안 가능</li>
+                        <li><strong>Git 기반 형상관리 (Gitea/GitLab 대안)</strong>: FUN-04, FUN-05에서 Git 기반 소스코드 저장소, 프로젝트별 접근 권한 관리 요구 — OCP DevSpaces 또는 관련 Red Hat 개발 환경 솔루션 제안 가능</li>
+                        <li><strong>RFP 명시 Red Hat 제품명: 없음</strong> — 상용 Red Hat 제품명은 RFP 내 명시되지 않음</li>
+                        <li><strong>제안 전략</strong>: GS인증 1등급 국내 K8s 파트너(예: 쿠버네티스 기반 국산 플랫폼)와 협력하여 OCP 기반 솔루션을 제공하거나, 엔터프라이즈 서버 OS(RHEL) 번들 납품 형태로 SI 파트너를 통한 간접 참여 전략 권장</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
