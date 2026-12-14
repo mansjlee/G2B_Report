@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00315743 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>충청북도 소방본부_2027년~2028년 긴급구조표준시스템 유지관리 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>Linux 계열 서버 운영 명시, RH 상용 제품명 없음</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>충청북도 소방본부가 운영하는 긴급구조표준시스템(소방정보통신시스템 HW/SW 전반)의 무중단 운영을 위한 2년 장기 유지관리 용역 사업</li>
+                        <li>119종합상황실 종합접수대, 출동지령방송시스템, GIS시스템, 소방정보시스템, AI 신고접수시스템, 재난영상통합플랫폼 등 긴급구조 관련 모든 시스템의 장애 예방·점검·복구 및 보안 관리</li>
+                        <li>소방관서 신·증설 시 긴급구조시스템 데이터 및 시스템 변경 작업, GIS 데이터 현행화, 보안취약점 개선 등 종합 운영지원 수행</li>
+                        <li>주요정보통신기반시설로 지정되어 있어 보안취약점 분석·평가 및 보안 조치 의무 이행 포함</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 금 2,908,910,000원 (부가가치세 포함) / 1차년도 1,454,455,000원, 2차년도 1,454,455,000원</li>
+                        <li><strong>사업 기간</strong>: 2027년 1월 1일 ~ 2028년 12월 31일 (2년 장기계속계약)</li>
+                        <li><strong>사업 범위</strong>: 소방본부(119종합상황실) 및 12개 소방관서 대상 긴급구조표준시스템 소프트웨어(19종 2,061점) 및 하드웨어(28종 729점) 유지관리 전반</li>
+                        <li><strong>계약 방법</strong>: 협상에 의한 계약 (기술능력평가 90% + 가격평가 10%)</li>
+                        <li><strong>입찰 자격</strong>: 소프트웨어사업자(업종코드 1468) + 정보통신공사업(업종코드 0036) 등록 업체, 중소기업 한정(대기업 참여 불가)</li>
+                        <li><strong>주요 일정</strong>: 2026년 11월 RFP 발행, 2027년 1월 1일 용역 개시 예정 (계약 후 7일 이내 착수계 제출)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>담당 기관</strong>: 충청북도 소방본부</li>
+                        <li><strong>담당 부서</strong>: 충북소방본부 119종합상황실</li>
+                        <li><strong>담당자</strong>: 소방경 김진삼</li>
+                        <li><strong>전화</strong>: 043-220-4941</li>
+                        <li><strong>팩스</strong>: 043-216-9119</li>
+                        <li><strong>주소</strong>: 충청북도 청주시 청원구 밀레니엄1로 57</li>
+                        <li><strong>이메일</strong>: 명시 없음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[핵심 기술 요구사항]</strong>
+                            <ul>
+                                <li>365일 24시간 무중단 운영 체계 유지 (상주 7명 + 비상주 1명, PM 포함)</li>
+                                <li>중요장애 1시간 이내, 119신고접수 관련 30분 이내, 기타장애 2시간 이내 복구</li>
+                                <li>HW/SW 정기점검 (일일·주간·월간·분기·반기별), 소방관서 반기 순회점검</li>
+                                <li>DBMS(Oracle) Upgrade·Patch·쿼리튜닝 무상 지원, 미들웨어(TMAX, Weblogic, Indigo) 운영 지원</li>
+                                <li>GIS 데이터 정기(연 2회) 및 비정기 현행화, 도로네트워크 데이터 연간 라이선스 갱신</li>
+                                <li>보안장비(방화벽, NAC, 망연계 등) 정책 점검 및 최신 패치 유지</li>
+                                <li>AI 119신고접수시스템, 통합영상플랫폼, 재난현장영상전송시스템 등 유지관리</li>
+                                <li>주요정보통신기반시설 보안취약점 분석·평가 및 개선 조치</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W 목록 — 통합발주 대상]</strong>
+                            <ul>
+                                <li>Web ToB Standard 5 — 1식 (소방차량관제시스템 AVL 연계)</li>
+                                <li>JEUS Standard 8 — 1식 (소방차량관제시스템 AVL 연계)</li>
+                                <li>DBMS Oracle 11g (긴급구조용) — 1식</li>
+                                <li>연계 DBMS Oracle Standard Edition 2 — 1식</li>
+                                <li>지령 TMAX (4core) — 2식</li>
+                                <li>MESIM EAI Adaptor (긴급구조, 인사정보 연계SW) — 1식</li>
+                                <li>MESIM ESB Adaptor (소방예방정보시스템 연계SW) — 1식</li>
+                                <li>AVL 맵 라이선스 Atlan Navi SDK — 400 USER</li>
+                                <li>119현장지원 맵 라이선스 Fire-SDK — 300 USER</li>
+                                <li>모바일 SSL VPN 라이선스 — 550 USER</li>
+                                <li>Exafe Vaccine, Keysec(보안키패드), AppDefence(위·변조) MDM — 440 USER</li>
+                                <li>ARS 라이선스 (영상접수대용) — 4 USER</li>
+                                <li>출동 SMS 매니저 — 1식</li>
+                                <li>Netclient 라이선스 250U (자산관리, 서버라이선스 포함) — 1식</li>
+                                <li>안랩 V3 NET Windows Server 라이선스 — 23 USER</li>
+                                <li>안랩 V3 EPPM 라이선스 — 23 USER</li>
+                                <li>안랩 V3 EPP 라이선스(패치관리) — 23 USER</li>
+                                <li>Veritas Backup 라이선스 — 2 LIC</li>
+                                <li>119콜백 라이선스 50U (서버LIC 1식 포함) — 1식</li>
+                                <li>CTI 라이선스 / ARS 라이선스 — 10 LIC</li>
+                                <li>녹취 라이선스 (녹취엔진 1식 포함) — 270 LIC</li>
+                                <li>실시간 상황정보 공유 엔진 라이선스 — 1 LIC</li>
+                                <li>콜백시스템 SW개발, ARS 업그레이드 — 1식</li>
+                                <li>CTI SW — 1식</li>
+                                <li>GIS 응용·DB·도로정보 데이터·주제도 관리 — 1식</li>
+                                <li>소방차량관제시스템 앱 — 1식</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 내 Red Hat 상용 제품명 미명시</strong>: RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품이 HW/SW 유지관리 대상 목록 어디에도 명시되어 있지 않음</li>
+                        <li><strong>순수 유지관리 용역 성격</strong>: 신규 S/W 도입·납품·구독 품목이 아닌 기존 운영 중인 시스템의 유지관리·운영 용역이 주 목적으로, Red Hat 신규 라이선스 직접 납품 기회는 제한적</li>
+                        <li><strong>미들웨어 경쟁 제품 명시</strong>: JEUS Standard 8 (티맥스소프트), Web ToB Standard 5 (티맥스소프트), TMAX (4core), Weblogic, Indigo 등 비 Red Hat WAS/미들웨어 제품이 운영 대상으로 확정되어 있음</li>
+                        <li><strong>DBMS 경쟁 제품 명시</strong>: Oracle 11g (긴급구조), Oracle Standard Edition 2 (연계DBMS)가 유지관리 대상으로 확정</li>
+                        <li><strong>경쟁 보안 제품 명시</strong>: 안랩 V3 NET/EPPM/EPP, Veritas Backup, Netclient, Exafe MDM 등 비 Red Hat 보안·백업 S/W가 명시적으로 도입·운영 중</li>
+                        <li><strong>대기업 입찰 불가</strong>: 중소기업 한정 입찰로 Red Hat Korea가 직접 입찰 불가 (SI 파트너를 통한 간접 공급만 가능)</li>
+                        <li><strong>JBoss 미명시</strong>: WAS 서버로 JEUS/Weblogic이 운영 중이며, JBoss(EAP 포함) 관련 항목이 RFP에 전혀 없음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>Linux/Unix 계열 서버 운영 환경 명시</strong>: PM 인력요건에 "Unix, 리눅스계열 서버 운영", "AIX 운영" 등이 명시되어 있어 RHEL 제안 가능성 존재 — 단, 현행 OS가 특정되지 않고 일반 문구 수준</li>
+                        <li><strong>다수 Linux 기반 서버 운영</strong>: HPE DL360/DL380, Lenovo SR650, DELL PowerEdge, IBM Power System S924 등 다수 서버가 운영 중이며, 현행 OS가 미지정 상태로 RHEL 전환·제안 여지 있음</li>
+                        <li><strong>OS 플랫폼 현행화 지원 과업 포함</strong>: MAR-011(노후장비 교체 작업 지원)에 "시스템 운영 서비스 미들웨어 플랫폼, OS 변경 작업 수행" 명시 — OS 교체 프로젝트 발생 시 RHEL 제안 기회</li>
+                        <li><strong>공개SW 기술지원 의무</strong>: MAR-003에 "솔루션에 포함된 공개용 SW에 대한 기술지원 제공" 명시 — 현재 공개SW(예: CentOS 등) 기반 운영 중인 경우 RHEL 전환 컨설팅 기회 존재</li>
+                        <li><strong>Ansible 활용 가능 영역</strong>: 150대 업무용 PC 유지관리, 보안 패치 관리(PMS), 다수 서버/네트워크 장비 운영 등 대규모 자동화 필요 환경 존재 — Ansible Automation Platform 제안 가능</li>
+                        <li><strong>RFP 내 Red Hat 제품명 명시 없음</strong>: 현재 RFP 본문 및 SW 목록 어디에도 Red Hat 상용 제품명이 직접 기재되지 않아 판정 근거는 중간 수준에 해당</li>
+                        <li><strong>파트너 경유 간접 기회</strong>: 낙찰된 SI 사업자가 유지관리 중 OS·미들웨어 현행화, 보안 강화 목적으로 RHEL 또는 Ansible 도입을 검토할 경우 채널 파트너를 통한 공급 기회 발생 가능</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
