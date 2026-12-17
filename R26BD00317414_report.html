@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00317414 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>중소벤처기업진흥공단_성과보상공제시스템 운영 및 유지관리 용역 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color=red>높음<br>RHEL 운영환경 명시(개발환경 표 기재)</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>중소벤처기업진흥공단(KOSME)의 성과보상공제시스템(내일채움공제, 청년내일채움공제, 중기재직자우대저축공제 등) 및 홈페이지(PC·모바일 반응형 웹)에 대한 운영 및 유지관리 용역</li>
+                    <li><strong>안정적 서비스 제공</strong>: 상시 모니터링 및 장애대응을 통한 중단 없는 서비스 제공</li>
+                    <li><strong>대외연계 안정성 확보</strong>: 금융기관·공공기관 연계 시스템의 신속 대응 체계 마련</li>
+                    <li><strong>신속한 요구사항 대응</strong>: 정부정책·법령 등 환경 변화에 따른 시스템 신속 반영</li>
+                    <li><strong>품질 향상 및 보안 강화</strong>: 유지관리 및 UI/UX 개선, 정보보호 수준 강화</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 1,598,404,000원 (VAT 포함, 약 15.98억원)</li>
+                    <li><strong>사업 기간</strong>: 2027.04.01. ~ 2029.03.31. (24개월, 장기계속계약)</li>
+                    <li><strong>사업 범위</strong>: ① 성과보상공제 업무시스템(통합정보시스템) 운영 및 유지관리 ② 내일채움공제 홈페이지(PC·모바일 반응형 웹) 운영 및 유지관리 ③ 대외연계(공공기관·금융기관) 운영 및 관리 ④ 기능 추가·변경 개발 및 형상관리 ⑤ 24시간 장애 대응 및 보안 관리</li>
+                    <li><strong>주요 일정</strong>: 2027년 3월 계약추진 → 2027년 4월 사업착수(1차) → 2028년 1월 2차년도 착수 → 2029년 1월 3차년도 착수 → 2029년 3월 사업완료</li>
+                    <li><strong>계약 방법</strong>: 제한경쟁(총액), 협상에 의한 계약 / 중소기업·소상공인 한정 (대기업·중견기업 참여 불가)</li>
+                    <li><strong>평가 기준</strong>: 기술능력평가 90점, 입찰가격평가 10점</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>주관기관</strong>: 중소벤처기업진흥공단 (KOSME)</li>
+                    <li><strong>담당 부서</strong>: ICT운영실</li>
+                    <li><strong>관리자</strong>: 김석규 팀장 / Tel: 055-751-9661 / Email: neoneko@kosmes.or.kr</li>
+                    <li><strong>담당자</strong>: 김진영 대리 / Tel: 055-751-9476 / Email: jykim0628@kosmes.or.kr</li>
+                    <li><strong>과업·제안 문의</strong>: ICT운영실 김진영 대리 (상동)</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>기술 요구사항</strong>:
+                        <ul>
+                            <li>WEB/WAS/DB 및 데몬 프로세스 24시간 모니터링 및 장애대응</li>
+                            <li>현행 개발환경 준수: 운영체제(Solaris, <strong>RHEL</strong>), DBMS(Oracle), WEB(Webtier), WAS(Weblogic), 개발프레임워크(전자정부 표준프레임워크, Java, Nexacro), 리포팅(Crownix/RD)</li>
+                            <li>대외연계(VAN, 금융기관 펌뱅킹, 공공마이데이터, 행정정보공동이용, SMS/LMS/카카오알림톡 등) 운영 및 오류 조치</li>
+                            <li>SR(Service Request) 채널 운영 및 월평균 157건 처리</li>
+                            <li>SLA 체결 및 이행 (A2등급, 1등급 장애 가용률 목표 100%/최소허용 99.92%)</li>
+                            <li>보안취약점 점검·조치, 개인정보 암호화(DGuard 솔루션), 소프트웨어 개발보안 준수</li>
+                            <li>모바일 웹(반응형) Android/iOS 호환 운영 및 UI/UX 개선</li>
+                            <li>재정추계 시스템, 공공마이데이터 연계, 중소기업 재직자 우대 저축공제 신규 서비스 안정화</li>
+                        </ul>
+                    </li>
+                    <li><strong>구매 명시 S/W</strong>: 본 사업은 운영 및 유지관리 용역으로 S/W 별도 구매(통합발주·납품) 품목은 명시되어 있지 않음. 단, 현행 운영 환경에 다음 S/W가 명시됨:
+                        <ul>
+                            <li>운영체제: <strong>RHEL (Red Hat Enterprise Linux)</strong> - 홈페이지 서버 운영 (수량 미명시, 인프라 구성도 비공개)</li>
+                            <li>운영체제: Solaris - 업무시스템 서버</li>
+                            <li>DBMS: Oracle</li>
+                            <li>WEB: Oracle Webtier</li>
+                            <li>WAS: Oracle Weblogic</li>
+                            <li>DB 암호화: DGuard</li>
+                            <li>시스템S/W 61종 (WEB, WAS, DBMS, 백업솔루션, 정보보호 등) - 세부 목록 비공개</li>
+                        </ul>
+                    </li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>S/W 신규 납품·구독 항목 없음</strong>: 본 사업은 순수 운영·유지관리 용역으로, 별도의 S/W 구매 또는 통합발주 품목이 RFP에 명시되어 있지 않음. Red Hat 제품의 신규 도입·납품·구독 갱신 발주는 직접적으로 포함되지 않음</li>
+                    <li><strong>인프라 구성도 비공개</strong>: 보안상 인프라 세부 구성이 비공개 처리되어 있어 RHEL 적용 서버 수량·범위를 정확히 파악하기 어려움 (보안서약서 징구 후 열람 가능)</li>
+                    <li><strong>현행 환경 준수 제약</strong>: RFP에서 현행 개발·운영 환경(Weblogic, Oracle, Nexacro 등)을 그대로 준수하도록 요구하여 플랫폼 변경 제안이 현실적으로 어려움</li>
+                    <li><strong>중소기업 한정 입찰</strong>: 대기업·중견기업 참여 불가로 Red Hat 직접 입찰은 불가하며, 중소 SI 파트너를 통한 간접 제안만 가능</li>
+                    <li><strong>JBoss/OpenShift 미명시</strong>: WAS는 Oracle Weblogic으로 명시되어 있고, JBoss EAP 또는 OpenShift 등 Red Hat WAS·컨테이너 플랫폼은 현행 환경에 없음</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>RHEL 유지보수 대상 명시 (높음 판정 근거)</strong>: RFP 내 "정보시스템 개발 환경" 표에 홈페이지 서버 운영체제로 <strong>RHEL (Red Hat Enterprise Linux)</strong>이 명시적으로 기재되어 있음. 현행 운영·유지관리 대상 인프라에 RHEL이 포함된 것으로, 판정 규칙 1)-④에 해당하여 <strong>높음</strong> 판정</li>
+                    <li><strong>RHEL 구독 갱신·확장 기회</strong>: 사업기간(2027.04 ~ 2029.03) 동안 RHEL 운영 환경을 유지·관리하는 과정에서 구독 갱신, 버전 업그레이드, 확장 등의 영업 기회 발생 가능</li>
+                    <li><strong>파트너 협력 접근</strong>: 본 사업을 수주하는 중소 SI 사업자를 통해 RHEL 구독 공급 협력 가능 (기술 지원, 파트너 채널 활용)</li>
+                    <li><strong>인프라 교체·개선 지원 과업 포함</strong>: RFP 과업 내용 중 "인프라 장비 교체·개선 및 이관 지원" 항목이 포함되어 있어, 차기 서버 교체 시 RHEL 도입·확대 제안 기회로 활용 가능</li>
+                    <li><strong>보안 강화 니즈</strong>: 국가정보원, 개인정보보호위원회 보안 점검 대응, 취약점 조치 등 강도 높은 보안 요구사항이 있어 RHEL의 보안 기능(SELinux, CVE 패치 등) 강점 어필 가능</li>
+                    <li><strong>RFP 내 Red Hat 제품 명시 목록</strong>:
+                        <ul>
+                            <li><strong>RHEL (Red Hat Enterprise Linux)</strong>: 홈페이지 서버 운영체제로 명시 (수량 미기재, 인프라 구성도 비공개)</li>
+                        </ul>
+                    </li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
