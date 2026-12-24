@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00319828 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>한국해양진흥공사_관리회계시스템 구축 사업 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color=red>낮음<br>S/W 미포함 용역, Rocky Linux·PostgreSQL 명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>한국해양진흥공사의 관리회계 Master Plan을 기반으로 조직·사업·고객·계약별 수익성 분석을 위한 <strong>관리회계시스템을 신규 구축</strong>하는 사업</li>
+                    <li>현행 물량 중심의 경영관리 체계에서 벗어나 사업별·조직별 수익성에 기반한 경영관리 체계로 전환</li>
+                    <li>내부이전가격(FTP) 방식의 자금원가, 활동기준원가(ABC) 방식의 업무원가 산출 시스템 구축</li>
+                    <li>관리결산 절차 전산화 및 경영계획·손익예측 기능 구현을 통한 의사결정 지원 체계 마련</li>
+                    <li>컨설팅(업무요건 설계·검증) + 시스템 개발(구축)을 통합하여 단일 사업자가 수행하는 구조</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 1,967,252천원 이내 (부가세 포함) ※ SSO 라이선스 등 소프트웨어 구매비 및 클라우드 사용료는 제외(공사 별도 발주)</li>
+                    <li><strong>사업 기간</strong>: 계약일로부터 10개월</li>
+                    <li><strong>사업 범위</strong>: ① 관리회계 업무요건 상세화 및 시스템 설계, ② 기준정보관리 시스템 구축, ③ 수익성분석 시스템 구축, ④ 활동기준원가(ABC) 업무원가 산출 시스템 구축, ⑤ 내부이전가격(FTP) 자금원가 산출 시스템 구축, ⑥ 경영계획 및 손익예측 시스템 구축, ⑦ 관리결산 운영 및 공통기능 구축, ⑧ 원천시스템(ERP·DW 등) 연계 및 데이터 구축, ⑨ 관리회계 체계 구현 지원(컨설팅), ⑩ 시스템 환경 구성(개발·운영환경), ⑪ 테스트·시범운영·운영이관</li>
+                    <li><strong>계약 방법</strong>: 제한경쟁입찰 (협상에 의한 계약), 대기업·중견기업 참여 제한(20억원 미만 사업)</li>
+                    <li><strong>주요 일정</strong>: M-3~M 추진계획·입찰·업체선정 → M~M+2 분석·설계(업무설계, 논리·물리설계) → M+3~M+7 프로그램 개발 및 단위테스트 / 보고서 개발 / 인프라 개발환경 구축 → M+6~M+8 통합테스트 → M+8~M+9 운영환경 구축 및 프로그램 이관·오픈</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>제안/과업내용 담당</strong>: 기획조정실 이미영 과장 / ☎ 051-795-1522 / ✉ miylee@kobc.or.kr</li>
+                    <li><strong>입찰/계약사항 담당</strong>: 재무회계부 김형균 과장 / ☎ 051-795-1577 / ✉ hkkim85@kobc.or.kr</li>
+                    <li><strong>발주기관</strong>: 한국해양진흥공사 (부산광역시 해운대구 마린시티 2로 38)</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>[기술 요구사항]</strong>
+                        <ul>
+                            <li>OS: <strong>Rocky Linux 8.10</strong> 명시 적용</li>
+                            <li>DBMS: <strong>PostgreSQL 18</strong> 명시 적용</li>
+                            <li>WAS/WEB: <strong>Tomcat 10 이상</strong> 명시 적용</li>
+                            <li>개발 프레임워크: 전자정부 표준프레임워크 최신버전 (Jakarta EE 기반, Tomcat 10 이상 환경)</li>
+                            <li>운영서버: 공사 계약 민간 클라우드(공공기관용 보안인증) 활용 — DB 서버 2식(Active-Standby), AP 서버 2식(L4 부하분산)</li>
+                            <li>개발서버: 공사 내부망 클라우드 제공 — DB 서버 1식, AP 서버 1식</li>
+                            <li>별도 H/W 도입 및 인프라 구축은 본 사업 범위 제외(공사 제공 환경 활용)</li>
+                            <li>HA, DB 접근제어·암호화, 서버 접근제어, L4, 백신: 클라우드 구독 포함 솔루션 활용(사업자 조달 아님)</li>
+                            <li>SSO: 공사 기 운영 솔루션 연계 (라이선스는 공사 별도 구매)</li>
+                            <li>DW(데이터웨어하우스) 중심의 원천시스템 연계 구조 (ERP·AraOn·리스크관리 등)</li>
+                        </ul>
+                    </li>
+                    <li><strong>[구매가 명시된 S/W - 직접구매 대상 상용소프트웨어 구매계획(별첨3 서식3)]</strong>
+                        <ul>
+                            <li><strong>SSO 1 Core</strong> — 공사 직접구매(조달 직접구매, 본 사업 발주 범위 외)</li>
+                            <li>그 외 UI 프레임워크, 보고서 도구, 배치 스케줄러 등 시스템 구축에 필요한 소프트웨어는 사업자가 제안하되, <strong>상용 소프트웨어는 품목·수량·라이선스 조건을 제안서에 명시하고 사업비에 포함</strong>하도록 요구 (구체적 품목은 제안사 자율 제안)</li>
+                        </ul>
+                    </li>
+                    <li><strong>[비즈니스 요구사항]</strong>
+                        <ul>
+                            <li>수익성 분석: 조직·사업·고객·계약별 다차원 수익성 산출 및 경영진 Dashboard 제공</li>
+                            <li>FTP 자금원가 산출: 원화/외화 수익률곡선 생성, 계약속성별 FTP Method 관리</li>
+                            <li>ABC 업무원가 산출: 활동별 배부기준 관리, 단계별 원가 배부 및 목적별 원가 생성</li>
+                            <li>손익예측: 시나리오별 분기·연말 손익 산출, 개별 계약 손익예측</li>
+                            <li>관리결산 자동화: 결산 프로세스 관리·모니터링·마감 기능 구현</li>
+                            <li>통합 ERP(AraOn), DW 등 원천시스템과 월(분기) 단위 자동 데이터 연계</li>
+                            <li>과거 데이터 직전 8개 분기 적재 및 관리손익 산출·검증 필요</li>
+                            <li>입찰 자격: 최근 3년 이내 금융기관/공공기관 관리회계시스템(FTP·ABC·수익성분석 중 1개 이상) 설계·구축 단일 계약 10억원 이상 실적 1건 이상 보유 필요</li>
+                        </ul>
+                    </li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>[경쟁 OS 명시]</strong>: RFP ECR-002에 OS를 <strong>Rocky Linux 8.10</strong>으로 명시 확정. Rocky Linux는 Red Hat Enterprise Linux(RHEL)의 커뮤니티/대체 배포판으로, RHEL 상용 제품이 도입 품목으로 명시된 것이 아님. 판정 규칙상 RHEL 상용 품목이 아니므로 "높음" 불가</li>
+                    <li><strong>[RHEL 도입 품목 없음]</strong>: OS가 Rocky Linux로 확정되어 있어 RHEL 신규 납품·구독 기회 없음. 운영·유지보수 대상에도 RHEL 등 Red Hat 상용 제품명이 명시되지 않음</li>
+                    <li><strong>[WAS 경쟁 제품 명시]</strong>: WAS를 Tomcat 10 이상으로 명시. JBoss EAP/WildFly 도입 여지 없음</li>
+                    <li><strong>[DBMS 경쟁 제품 명시]</strong>: PostgreSQL 18 명시. Red Hat Data Grid·AMQ 등 데이터 계층 제품 제안 여지 미미</li>
+                    <li><strong>[인프라 별도 조달 없음]</strong>: 운영서버 및 개발서버는 공사가 제공하는 클라우드 환경 활용. 별도 H/W·인프라 도입 없음</li>
+                    <li><strong>[보안·HA 솔루션 클라우드 포함]</strong>: HA, DB 접근제어, 서버 접근제어, L4, 백신 등 보안 솔루션은 공사 클라우드 구독에 포함된 솔루션 적용. 별도 사업자 조달 불필요</li>
+                    <li><strong>[SSO 공사 직접구매]</strong>: SSO 라이선스(1 Core)는 공사가 별도 직접구매. 본 사업 통합발주 범위 외</li>
+                    <li><strong>[S/W 납품 최소화]</strong>: 본 사업은 시스템 개발·구축 용역 중심이며, 상용 S/W 도입은 UI 프레임워크·보고서 도구·배치 스케줄러 등 사업자 자율 제안 항목만 해당. Red Hat 제품군과 연관성 낮음</li>
+                    <li><strong>[OpenShift·Ansible·Kubernetes 요구 없음]</strong>: 컨테이너, PaaS, 자동화 플랫폼 관련 요구사항 전혀 없음. 전통적 VM 기반 2-Tier(AP+DB) 구성</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>[RFP 내 Red Hat 상용 제품 명시 없음]</strong>: RFP 전체에 RHEL, OpenShift, Ansible, JBoss EAP, Satellite 등 Red Hat 상용 제품명이 도입·납품·유지보수 대상으로 명시된 사례 없음</li>
+                    <li><strong>[Rocky Linux → RHEL 전환 제안 가능성 이론적 존재]</strong>: Rocky Linux는 RHEL 호환 커뮤니티 배포판이므로 이론적으로 RHEL 전환 제안이 가능하나, RFP에서 Rocky Linux 8.10을 명시 확정하여 사실상 대체 여지 극히 낮음. 판정 규칙상 "중간"이 아닌 "낮음"으로 판정 (경쟁 OS 확정, RHEL 상용 품목 없음)</li>
+                    <li><strong>[오픈소스 활용 환경]</strong>: 개발 프레임워크, 오픈소스 라이브러리 등 활용 명시. 단, Red Hat 상용 구독 제품과 직접 연계되는 오픈소스 활용 요구는 없음</li>
+                    <li><strong>[향후 기회]</strong>: 본 사업 완료 후 운영·유지보수 사업에서 Rocky Linux → RHEL 전환 또는 OpenShift 기반 클라우드 네이티브 전환 제안 접점으로 활용 가능 (장기 파이프라인 관점)</li>
+                    <li><strong>※ 결론</strong>: RFP에 Red Hat 상용 제품이 도입·유지보수 대상으로 명시되지 않았으며, OS는 Rocky Linux, WAS는 Tomcat으로 확정되어 Red Hat 제품 제안 가능성이 낮음. <strong>판정: 낮음</strong></li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

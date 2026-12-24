@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BK01923411 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>한전KDN_27년 MDMS EXADATA 설비 유지보수 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="red">낮음<br>Oracle Exadata/DB 전용 유지보수, RH 제품 없음</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>한국전력공사의 "2027년 AMI분야 운영 업무위탁 용역" 사업 수행을 위해 MDMS(미터데이터관리시스템) SW의 정기적인 관리를 통한 안정적 운영 및 무장애 서비스 제공이 목적</li>
+                        <li>Oracle Exadata 기반 DW Appliance, Storage Server, DBMS 등 설비에 대한 유지보수 및 장애 예방·복구 체계 운영</li>
+                        <li>발주기관: 한전KDN (한국전력공사 계열 IT 전문기업)</li>
+                        <li>원 발주사: 한국전력공사 (하도급 구조: 한전KDN → 낙찰업체)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 20억 원 미만 (대기업 입찰 참여 제한 적용)</li>
+                        <li><strong>사업 기간</strong>: 착수일 ~ 2027년 12월 31일</li>
+                        <li><strong>사업 범위</strong>: Oracle Exadata 기반 MDMS 설비(DW Appliance X-7·X-8-2, Storage Server, DBMS, RAC, Partitioning, Advanced Security, Active Data Guard, ODI EE 등) S/W 유지보수 (본사 2·3·4단계 도입 설비 전체)</li>
+                        <li><strong>주요 일정</strong>: 2026년 10월 RFP 공고, 입찰서(가격 및 기술) 제출일시는 공고문 참조, 계약 후 5일 이내 제조사 공급자 확약서 및 기술지원 확약서 제출 필요</li>
+                        <li><strong>계약 방법</strong>: 제한경쟁 / 협상에 의한 낙찰제 (기술능력 80% + 입찰가격 20%)</li>
+                        <li><strong>사업 분류</strong>: 소프트웨어 유지 및 지원 서비스 (품명번호: 8111229901)</li>
+                        <li><strong>특이사항</strong>: 재하도급 금지, 중소 소프트웨어사업자 대상 사업(대기업 입찰 참여 제한)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>제안서 관련 문의</strong>: 미터링사업처 미터링서비스부 / 과장 박용효 / 전화: 061-931-7185</li>
+                        <li><strong>계약 관련 문의</strong>: ESG경영처 공정계약실 / 차장 이활림 / 전화: 061-931-6861</li>
+                        <li><strong>이메일</strong>: RFP 내 미기재</li>
+                        <li><strong>제출처</strong>: 조달청 나라장터 (http://g2b.go.kr) 온라인 제출</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[유지보수 대상 설비 (S/W)]</strong>
+                            <ul>
+                                <li>DW Appliance X-7 1식 (본사 2·3단계 도입)</li>
+                                <li>DW Appliance X-8-2 1식 (본사 2·3단계 도입)</li>
+                                <li>Storage Server S/W 1식</li>
+                                <li>DBMS 1식</li>
+                                <li>Partitioning 1식</li>
+                                <li>RAC 1식</li>
+                                <li>DW X8-2 SW 1식</li>
+                                <li>DB Sync 1식</li>
+                                <li>보안솔루션 1식</li>
+                                <li>X8-2 Database Server 2식 (본사 4단계 도입)</li>
+                                <li>X8-2 HC Storage Server 6식 (본사 4단계 도입)</li>
+                                <li>Oracle Exadata Storage Server Software (HC License) 1식</li>
+                                <li>Database EE License 1식</li>
+                                <li>RAC 1식</li>
+                                <li>Partitioning 1식</li>
+                                <li>Advanced Security 1식</li>
+                                <li>Oracle Active Data Guard 1식</li>
+                                <li>Oracle Data Integrator EE 1식</li>
+                            </ul>
+                        </li>
+                        <li><strong>[핵심 기술 요구사항]</strong>
+                            <ul>
+                                <li>24/7/365 장애 대응 체계 구축 및 장애 복구 2시간 이내 완료</li>
+                                <li>월 1회 정기 예방점검 및 특별점검 수행</li>
+                                <li>DR(Disaster Recovery) 운영 기술지원 (한전 대전 DR센터 연계)</li>
+                                <li>상용 S/W 라이선스 관리 및 최신 상태 유지</li>
+                                <li>보안 취약점 점검 및 보완 조치 지원</li>
+                                <li>계약 후 5일 이내 제조사 발급 공급자 확약서 및 기술지원 확약서 제출 필수</li>
+                                <li>연 2회 이상 사용자 교육 실시</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매·납품 S/W]</strong>: 본 사업은 기존 Oracle Exadata 설비에 대한 순수 유지보수 용역으로, 신규 S/W 구매·납품 항목 없음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>신규 S/W 납품·구매 없음</strong>: 본 사업은 기존 Oracle Exadata 설비에 대한 순수 유지보수 용역이며, 신규 소프트웨어 도입·납품·구독 항목이 전혀 없음</li>
+                        <li><strong>Oracle 전용 환경 확정</strong>: 유지보수 대상이 Oracle Exadata, Oracle Database EE, Oracle RAC, Oracle Active Data Guard, Oracle Data Integrator EE, Oracle Partitioning, Oracle Advanced Security 등 Oracle 제품군으로 완전히 고정되어 있음</li>
+                        <li><strong>Red Hat 제품명 전무</strong>: RFP 전체 문서에 RHEL, OpenShift, Ansible, JBoss, Satellite 등 Red Hat 상용 제품명이 단 한 건도 명시되어 있지 않음</li>
+                        <li><strong>기술 스택 무관</strong>: 유지보수 대상 기술 스택이 Oracle Exadata 어플라이언스 중심으로, Red Hat 솔루션과 연관성이 없음</li>
+                        <li><strong>Linux·컨테이너 언급 없음</strong>: OS, Linux, 컨테이너, Kubernetes 등 Red Hat 제안 여지가 될 수 있는 기술 환경도 RFP 내 명시되지 않음</li>
+                        <li><strong>대기업 입찰 참여 제한</strong>: 20억 원 미만 사업으로 소프트웨어 진흥법에 따라 대기업 입찰 참여가 제한되어 Red Hat Korea 직접 참여 불가</li>
+                        <li><strong>재하도급 금지</strong>: 계약상대자는 공동수급 및 하도급 불가 조건으로 파트너를 통한 간접 참여도 제약됨</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>제안 가능 포인트: 없음</strong></li>
+                        <li>RFP 전체에 Red Hat 상용 제품(RHEL, OpenShift, Ansible, JBoss EAP, Satellite 등)이 전혀 명시되어 있지 않음</li>
+                        <li>Linux, 컨테이너, Kubernetes, 자동화 등 Red Hat 솔루션 스택을 적용할 수 있는 기술 요구사항도 존재하지 않음</li>
+                        <li>Oracle Exadata 전용 유지보수 용역으로, 기술 환경·대상이 완전히 Oracle 플랫폼으로 한정되어 있어 Red Hat 제품 제안 접점이 없음</li>
+                        <li>신규 S/W 도입이나 플랫폼 전환 계획이 없는 단순 유지보수 용역이므로 향후 전환 기회도 본 사업 내에서는 창출되지 않음</li>
+                        <li><strong>RFP에 명시된 Red Hat 제품명·수량: 없음</strong></li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
