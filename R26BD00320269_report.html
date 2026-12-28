@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00320269 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>경찰청_AI 기반 차세대 112시스템 구축(1차) - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>Linux·컨테이너·K8s 제안 여지 명확</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>연간 약 1,800만 건에 달하는 112신고를 AI 기반으로 고도화하여 신속·정확·일관성 있는 신고처리 체계 구축</li>
+                        <li>STT·LLM·RAG 등 AI 기술을 활용한 신고내용 분석, 사건유형·긴급도 추천, 출동요소 추천 등 AI 서비스 플랫폼 구축</li>
+                        <li>신고자·사건·사건관계인 중심의 데이터 통합 DB 및 지능형 융합·분석 플랫폼 구축</li>
+                        <li>클라우드 네이티브·MSA 기반의 차세대 112 운영환경 구축(IaaS·PaaS 기반)</li>
+                        <li>기존 112시스템(신고접수·출동지령·폴맵 등) 지능형 체계로 고도화</li>
+                        <li>국정과제 74-6(치안 AI 혁신)과 연계된 경찰청 12대 선도프로젝트 과제</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 127억 4,700만원(부가세 포함) / 직접구매 대상 상용SW 4종(4억 9,000만원)은 별도 발주</li>
+                        <li><strong>사업 기간</strong>: 계약체결일로부터 10개월</li>
+                        <li><strong>사업 범위</strong>: ① 차세대 112 AI 서비스 플랫폼 구축 ② 지능형 112시스템 고도화 ③ 지능형 폴맵 고도화 ④ 112 데이터 통합 DB 구축 ⑤ 지능형 융합·분석 플랫폼 구축 ⑥ 지능형 클라우드 통합 운영환경 구축(IaaS·PaaS 기반, 국가정보자원관리원 대구센터 민관협력존 활용)</li>
+                        <li><strong>계약 방법</strong>: 제한경쟁입찰 (협상에 의한 계약) / 조달청 평가, 기술평가 90% + 가격평가 10%</li>
+                        <li><strong>주요 일정</strong>: 용역사업자 선정 → 계약 체결 → M+1~M+9 단계별 요구사항 분석·설계·구현·테스트 → 착수/중간/완료 보고</li>
+                        <li><strong>입찰 특이사항</strong>: 국가안보(치안) 분야 중소기업 참여지원 예외사업으로 대기업 참여 가능(단, 매출액 8천억원 이상 대기업 간 공동수급 제한)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>수요기관</strong>: 경찰청</li>
+                        <li><strong>주관부서</strong>: 범죄예방대응국 치안상황과</li>
+                        <li><strong>사업 책임자</strong>: 경정 김상균 / TEL: 02-3150-0525</li>
+                        <li><strong>사업 실무자</strong>: 경감 안민권 / TEL: 02-3150-0939</li>
+                        <li><strong>사업 문의</strong>: 담당자에게 유선전화를 통해 문의 (HW·SW 현황 열람은 보안서약서 제출 후 담당자 입회하에 가능, 사전 면담 약속 필요)</li>
+                        <li><strong>이메일</strong>: 명시되지 않음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[핵심 기술 요구사항]</strong>
+                            <ul>
+                                <li>STT(음성→텍스트 변환): 한국어 CER 8% 이하(인식률 92% 이상), 발화 후 1초 이내 텍스트 현출, 450석(채널) 동시 처리</li>
+                                <li>LLM/RAG 기반 AI 서비스: 사건종별 분류 정확도 90% 이상(Top-1), 긴급도 분류 정확도 95% 이상, 발화 종료 후 3.5초 이내 추천 결과 현출</li>
+                                <li>클라우드 네이티브·MSA 아키텍처: IaaS·PaaS 기반 운영환경, 컨테이너 기반 배포, Kubernetes 환경, CI/CD·DevSecOps 파이프라인 구축</li>
+                                <li>데이터 레이크하우스 구축: S3 API 표준 오브젝트 스토리지, 오픈 테이블 포맷(Iceberg, Parquet), ACID 트랜잭션, MPP 분산 처리</li>
+                                <li>DBMS: 오픈소스 기반(PostgreSQL, MySQL 등) 클라우드 네이티브 DBMS 전환 (상용 버전 엔터프라이즈 오픈소스 공급 조건)</li>
+                                <li>WAS: JEE 1.6 이상 표준 인증, 전자정부 표준 프레임워크 호환성, Open JDK 1.8 이상 지원, 엔터프라이즈 또는 오픈소스 안정적 기술지원</li>
+                                <li>보안: CC인증·국정원 보안적합성 검증 필수, DevSecOps, 공급망 보안, AI 레드티밍, RBAC, 다중인증(MFA)</li>
+                                <li>GitLab 기반 형상관리, 24시간 365일 모니터링·보안 관제</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 통합발주 대상]</strong>
+                            <ul>
+                                <li>생성형 AI 서비스 플랫폼 1식 (통합발주)</li>
+                                <li>음성인식(STT) 솔루션 1식 / 음성합성(TTS) 기능 포함 (통합발주)</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 직접구매 대상 (별도 발주, 4종)]</strong>
+                            <ul>
+                                <li>텍스트 분석(TA) 솔루션 1식 (직접구매)</li>
+                                <li>검색엔진 솔루션 1식 (직접구매)</li>
+                                <li>데이터 추출·변환·적재(ETL) 솔루션 1식 (직접구매)</li>
+                                <li>개인정보 비식별화 솔루션 1식 (직접구매)</li>
+                            </ul>
+                        </li>
+                        <li><strong>[클라우드 임차 규격 - 운영체제]</strong>: 클라우드 서버 운영체제 항목은 대부분 "오픈소스" 또는 "Linux"로 명시 (상용 OS 미지정). 일부 서버는 "오픈소스 DBMS(PostgreSQL, MySQL 등)" 명시. WEB/WAS/DB 라이선스 또는 기술지원 필요 시 포함 항목 존재.</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 내 Red Hat 상용 제품명 미명시</strong>: RHEL, OpenShift, Ansible, JBoss EAP, Satellite 등 Red Hat 상용 제품명이 RFP 본문 어디에도 명시되지 않음. 현행 시스템 HW·SW 구성도는 비공개(보안서약 후 열람)로 현재 Red Hat 제품 운영 여부 확인 불가.</li>
+                        <li><strong>오픈소스 지향 아키텍처</strong>: 클라우드 서버 운영체제를 "오픈소스", DBMS를 "오픈소스 기반(PostgreSQL, MySQL 등)"으로 명시하여 특정 상용 OS 지정 없음. COR-003(종속성 배제·개방형 기술 적용) 조항으로 특정 상용 SW 종속 지양.</li>
+                        <li><strong>경쟁 플랫폼 가능성</strong>: Kubernetes/컨테이너 환경은 오픈소스 기반으로 제안 가능하여 OpenShift가 아닌 순수 K8s 또는 타사 솔루션으로도 충족 가능. PaaS는 "클라우드형 PaaS 제안 가능"으로 명시되어 특정 제품을 지정하지 않음.</li>
+                        <li><strong>직접구매 4종은 별도 발주</strong>: TA 솔루션, 검색엔진, ETL, 개인정보 비식별화 솔루션은 발주기관이 직접 구매하는 별도 발주 품목으로 SI 사업자의 통합발주 제안 대상이 아님.</li>
+                        <li><strong>공급망 보안 심사 조항</strong>: 발주기관이 구성요소의 안전성·신뢰성을 검증할 수 있으며, 중대한 보안상 위험이 확인되거나 필수 보안요건 미충족 시 도입 제한 가능(ECR-001). 원산지·공급경로 명시 필요.</li>
+                        <li><strong>현행 운영 시스템 비공개</strong>: 기존 112시스템 HW·SW 구성도 비공개로 현재 Red Hat 제품 도입 여부 사전 확인 불가.</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>[RHEL 제안 가능성]</strong>: 클라우드 서버 운영체제가 "오픈소스" 또는 "Linux"로 명시되어 OS 미지정 상태. AI 플랫폼·112 응용시스템 모두 Linux 계열 운영체제 사용 환경으로 RHEL 제안 가능. 단, 상용 OS 명시 없어 중간 수준의 제안 여지.</li>
+                        <li><strong>[OpenShift/OCP 제안 가능성]</strong>: Kubernetes 기반 컨테이너 플랫폼(PaaS) 명시(CSR-003: 쿠버네티스 플랫폼, 컨테이너 MSA 기반 클라우드 네이티브 플랫폼). "클라우드형 PaaS 제안 가능" 비고 명시. AI 플랫폼·112 응용시스템 모두 Master Node·Worker Node 구성 명시. OpenShift Container Platform(OCP) 제안의 핵심 기회.</li>
+                        <li><strong>[Ansible Automation Platform 제안 가능성]</strong>: CI/CD·DevSecOps 파이프라인, 자동화된 배포·관리 환경 요구(CSR-003). 클라우드 운영환경 자동화 요구사항에 Ansible 적용 가능.</li>
+                        <li><strong>[Quay / 컨테이너 레지스트리 제안 가능성]</strong>: 컨테이너 이미지 보안 검사(DevSecOps), 빌드/배포된 이미지 관리 기능 요구(CSR-003). Red Hat Quay 또는 OpenShift 내 레지스트리 적용 가능.</li>
+                        <li><strong>[JBoss EAP / WAS 제안 가능성]</strong>: CSR-005(임차 서비스 WEB/WAS 요구사항)에서 JEE 1.6 이상 표준 인증, 전자정부 표준 프레임워크 호환성, Open JDK 1.8 이상 지원, 엔터프라이즈 또는 오픈소스 안정적 기술지원 명시. JBoss EAP는 해당 조건을 충족하는 상용 WAS로 제안 가능. 단, RFP에 "JBoss" 명칭은 없으며 WAS 제품명 미지정.</li>
+                        <li><strong>[RHEL AI / OpenShift AI 제안 가능성]</strong>: LLMOps, MLOps 기반 AI 모델 학습·배포 파이프라인, GPU 환경, 모델 카탈로그·버전 관리 등 AI 플랫폼 요구사항(SFR-020~024). OpenShift AI(RHOAI) 플랫폼이 적용 가능한 환경.</li>
+                        <li><strong>[RHEL for SAP / Data Grid / AMQ 등 미들웨어 가능성]</strong>: 데이터 파이프라인, 실시간 스트리밍, 메시지 연계 환경 요구. AMQ(Red Hat AMQ Streams, Kafka 기반) 적용 검토 가능.</li>
+                        <li><strong>[RFP 내 Red Hat 제품 명시 현황]</strong>: RFP 전문에 RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품명이 직접 명시된 사례 없음. "Linux", "오픈소스", "컨테이너", "쿠버네티스", "MSA", "PaaS" 등 일반 기술 용어로만 기재됨.</li>
+                        <li><strong>[SI 파트너 협력 전략 필요]</strong>: 사업 특성상 대형 SI 사업자가 주도하는 구조. Red Hat은 SI 파트너(삼성SDS, LG CNS, SK C&C 등)와 협력하여 RHEL·OCP·Ansible·RHOAI 스택을 통합발주 품목 또는 클라우드 운영환경 구성 요소로 제안하는 전략 필요.</li>
+                        <li><strong>[GitLab 연계]</strong>: CSR-003에서 "GitLab 기반 형상관리" 명시. Red Hat OpenShift와 GitLab CI/CD 연동 환경 구성 가능.</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
