@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00320874 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>한국재정정보원_2027~2028년 e나라도움 시스템 운영·유지보수 사업 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>Linux·상용SW 운영 대상이나 RH 제품명 미명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>국고보조금 통합관리시스템(e나라도움)의 안정적 운영·유지보수 및 위탁운영을 목적으로 하는 사업</li>
+                        <li>보조금 통합포털, 능동형 부정징후 탐지모델, 부정수급 수행배제 시스템, 모바일 앱 등 운영위탁 대상 시스템과 '27년 3월까지 구축된 응용프로그램의 원활한 유지보수 및 운영 기술지원</li>
+                        <li>사용자 요구 반영, 제도변화 대응, AI 기반 서비스 운영, RPA 자동화 확대, 연계 시스템 모니터링 등 e나라도움의 안정적·효율적 운영·관리 추진</li>
+                        <li>중앙부처, 지자체, 공공·민간기관 등 다양한 사용자의 보조금 업무 지원</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 3,700,000,000원 (VAT 포함) ※ 차년도('28.1.~3.) 사업비는 국회 예산 심의에 따라 변동 가능</li>
+                        <li><strong>사업 기간</strong>: 2027.4.1. ~ 2028.3.31. (12개월)</li>
+                        <li><strong>사업 범위</strong>: ① 응용시스템 위탁운영 및 유지관리 (AP 운영·기능개선·사용자 지원·모바일 지원 등) ② 정보자원 위탁운영 (시스템 SW, DB, 연계, 보안, 시스템관제 등) ③ 상용SW 유지보수 계약 및 관리 (총 130여종) ④ 인프라(HW, SW, NW, 보안) 모니터링 및 국가정보자원관리원 협력 운영</li>
+                        <li><strong>계약 방식</strong>: 일반경쟁입찰, 협상에 의한 계약</li>
+                        <li><strong>주요 일정</strong>: 사업공고('26.12.) → 사업자 선정·인수인계('27.1.~3.) → 사업 착수('27.4.1.) → 착수·중간·완료 보고회 → 사업 완료('28.3.31.)</li>
+                        <li><strong>평가 비율</strong>: 기술평가 90%, 가격평가 10%</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>수요기관</strong>: 한국재정정보원</li>
+                        <li><strong>담당 부서</strong>: 보조금시스템관리부</li>
+                        <li><strong>연락처(정)</strong>: 02-6908-8616</li>
+                        <li><strong>연락처(부)</strong>: 02-6908-8253</li>
+                        <li><strong>주소</strong>: 서울특별시 중구 후암로 110, 9층</li>
+                        <li><strong>이메일</strong>: 별도 명시 없음 (유선 문의 안내)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[기술 요구사항]</strong>
+                            <ul>
+                                <li>응용프로그램(Java 기반) 운영·유지보수·기능개선: 보조사업관리, 집행정산, 부정수급관리, 포털, 모바일(Android/iOS) 등 1,456개 세부 기능 지원</li>
+                                <li>DB 운영관리: Oracle, Tibero DBMS 및 모니터링·CDC 등 관련 SW 운영, 연 4회 이상 DB 튜닝 필수</li>
+                                <li>시스템 SW(WEB·WAS) 및 상용 SW(인증·리포팅·검색 등) 운영관리, 보안패치, 성능관리</li>
+                                <li>연계 솔루션(eCross) 운영 및 3대 재정시스템(dBrain+, 보탬e, 에듀파인), 금융기관, 공공·민간 ERP 등 연계 모니터링·기술지원</li>
+                                <li>AI 서비스(보조금통합포털 AI검색, API Gateway, 데이터중계 등) 상시 운영 및 NCP 클라우드 서비스 이용관리</li>
+                                <li>RPA(업무자동화) 관리·운영 및 확대 지원</li>
+                                <li>생성형 AI 기반 검색 서비스 고도화 (벡터DB, RAG 설계 포함)</li>
+                                <li>Python 머신러닝 기반 부정징후 분석모델(랜덤포레스트, XGBoost, LightGBM) 운영·개선</li>
+                                <li>모바일 앱(Android, iOS) 운영: 구글플레이, 원스토어, 앱스토어, 갤럭시 스토어 배포 관리</li>
+                                <li>24시간 365일 무중단 운영체계 및 비상대응체계 유지, SLA 준수</li>
+                                <li>Unix→Linux 서버 전환 대응, DR센터(공주) 이전 관련 SW 이관 지원</li>
+                                <li>ISMS-P, ISO27001, 주요정보통신기반시설 인증 대응 및 보안관리</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 통합발주]</strong>
+                            <ul>
+                                <li>현재 운영 중인 <strong>총 130여종 상용SW</strong>에 대한 유지보수 계약 체결 의무 (도입금액의 14~25% 요율 적용) — 개별 제품명·수량은 보안상 세부 목록 비공개(방문 열람만 가능), 기술협상 후 우선협상대상자에게만 공개 예정</li>
+                                <li><strong>DB 형상관리 솔루션(ERWIN)</strong> — 신규 도입 대상으로 명시</li>
+                                <li><strong>트래픽 제어 솔루션(넷퍼넬)</strong> — 신규 도입 대상으로 명시</li>
+                                <li>데이터베이스(Tibero, Oracle) 및 모니터링·CDC 관련 SW</li>
+                                <li>연계 솔루션(eCross) 운영 포함</li>
+                                <li>※ 사업 수행 과정에 필요한 SW는 국산 및 공개SW 이용 권장</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 전체에 Red Hat 상용 제품명(RHEL, OpenShift, JBoss EAP, Ansible 등) 명시 없음</strong>: 구매·납품·유지보수 품목 목록에 Red Hat 제품이 명시되지 않음</li>
+                        <li><strong>상용SW 세부 목록 비공개</strong>: 130여종 상용SW 세부 목록이 보안상 비공개 처리되어, Red Hat 제품 포함 여부를 현 단계에서 확인 불가 — 우선협상대상자에게만 공개 예정</li>
+                        <li><strong>DB는 Oracle·Tibero로 명시</strong>: DBMS는 Oracle과 Tibero를 사용 중이며, 별도 오픈소스 DB 전환 언급 없음</li>
+                        <li><strong>경쟁·대체 클라우드 명시</strong>: AI 서비스용으로 NCP(네이버 클라우드 플랫폼)가 명시적으로 운영 중이며, Red Hat OpenShift 기반 클라우드 플랫폼 도입 언급 없음</li>
+                        <li><strong>순수 운영·유지보수 용역 중심</strong>: 신규 인프라·SW 도입이 최소화된 운영 용역 성격으로, 대규모 Red Hat 플랫폼 신규 도입 기회는 제한적</li>
+                        <li><strong>WAS 서버 제품명 미명시</strong>: WEB·WAS 운영을 명시하고 있으나, 구체적인 제품명(예: JBoss, WebLogic 등)이 RFP 본문에 기재되지 않아 JBoss 여부 확인 불가</li>
+                        <li><strong>국산·공개SW 권장 기조</strong>: RFP에서 "사업 수행 과정에 필요한 SW는 국산 및 공개SW 이용 권장"으로 명시하여 상용 Red Hat 제품 도입에 불리한 조건 존재</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>Linux 서버 운영 환경 명시</strong>: "Unix→Linux 서버 전환 대응" 과업이 명시되어 있어, RHEL 제안 가능성 존재 — 현재 Unix 서버를 Linux로 전환하는 과정에서 RHEL 채택 기회 검토 가능</li>
+                        <li><strong>기술 적용 계획표에 Linux 기반 서버 운영 명시</strong>: 플랫폼 및 기반구조 분야 기술적용계획표에 Linux 운영체제 적용이 포함되어 있으며, 기존 Linux 서버 운영 환경에서 RHEL 전환 여지 존재</li>
+                        <li><strong>WAS(WEB Application Server) 운영 대상 포함</strong>: 시스템 SW 운영관리 항목에 WEB·WAS가 포함되어 있어, 현행 WAS 제품이 JBoss 계열일 경우 Red Hat JBoss EAP 유지보수 기회 가능 (현재 제품명 비공개 상태)</li>
+                        <li><strong>130여종 상용SW 유지보수 계약 의무</strong>: 세부 목록 비공개이나, 기존 운영 환경에 Red Hat 제품이 포함되어 있을 가능성 배제 불가 — 우선협상대상자 선정 후 열람 시 확인 필요</li>
+                        <li><strong>컨테이너·클라우드 기술 여지</strong>: BPR·ISP 컨설팅을 통해 도출된 목표모델(클라우드, MSA 등)에 대한 최적안 도출 및 세부 목표 모델 설계 지원 과업이 포함되어 있어, 차세대 ISMP 사업 연계로 OpenShift 제안 기회 존재</li>
+                        <li><strong>Ansible 자동화 제안 여지</strong>: 24시간 365일 운영체계, 다수 서버·SW 관리, 보안패치·성능관리 자동화 필요성이 높아 Ansible Automation Platform 제안 검토 가능</li>
+                        <li><strong>AI/ML 운영 환경</strong>: Python 머신러닝 모델, 생성형 AI 서비스 운영 등 AI 워크로드가 존재하여 향후 Red Hat OpenShift AI 또는 RHEL AI 제안 여지 존재</li>
+                        <li><strong>RFP에 명시된 Red Hat(또는 동의어) 제품명·수량</strong>: 없음 (현 단계에서 명시적 Red Hat 제품 미확인)</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BK01928410 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>경인교육대학교_정보시스템 통합 유지보수 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange">중간<br>Linux·공개SW 운영 여지, 정확한 RH 제품명 미확인</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>경인교육대학교의 정보시스템 전반에 대한 <strong>통합 유지보수 용역</strong> 사업</li>
+                    <li>대학 내 운영 중인 각종 정보시스템의 안정적 운영·관리를 위한 유지보수 서비스 제공이 핵심 목표</li>
+                    <li>조달청(인천지방조달청)을 통한 협상에 의한 계약 방식으로 발주되는 공공기관 용역 사업</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 850,260,000원 (부가세 포함) / 추정가격 772,963,636원 (부가세 별도)</li>
+                    <li><strong>사업 기간</strong>: 납품기한 2029년 02월 28일까지 (전체 사업기간 기준 계약, 실제 계약체결일에 따라 개시일 정산)</li>
+                    <li><strong>사업 범위</strong>: 경인교육대학교 정보시스템 통합 유지보수 (1식, 총액계약, 분할납품 불가) / 정보통신공사업 및 소프트웨어사업자(컴퓨터관련서비스사업) 모두 등록된 중소기업 참여 가능</li>
+                    <li><strong>주요 일정</strong>: 제안서·가격입찰서 접수 개시 2027/01/20 10:00 / 접수 마감 2027/01/22 10:00 / 개찰(가격) 2027/01/22 11:00 (기술능력평가 후)</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>수요기관</strong>: 경인교육대학교</li>
+                    <li><strong>수요기관 담당자</strong>: 운영지원과 장아롱 ☎ 032-540-1136 (제안요청서·구매물품 상세 내역 문의)</li>
+                    <li><strong>집행기관</strong>: 인천지방조달청 장비구매과</li>
+                    <li><strong>집행기관 담당자</strong>: 이민정 ☎ 032-450-3536 (입찰공고·개찰·계약방법 등 문의)</li>
+                    <li><strong>이메일</strong>: 공고서 내 이메일 정보 미기재</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>사업 유형</strong>: 정보시스템 통합 유지보수 용역 (품명: 정보시스템유지관리서비스, 세부품명번호: 8111899901)</li>
+                    <li><strong>기술 요구사항</strong>: 제안요청서(RFP) 세부 내용은 별첨 과업지시서에 기재되어 있으나, 본 공고서 텍스트에는 구체적인 기술 요구사항이 포함되지 않음</li>
+                    <li><strong>평가 기준</strong>: 기술평가 90% + 가격평가 10% 종합 평가, 기술능력평가 85% 이상인 자 협상 적격자 선정</li>
+                    <li><strong>구매 명시 S/W</strong>: 본 공고서 텍스트 내에 통합발주 또는 직접구매 대상 S/W 품목이 구체적으로 명시되지 않음 (제안요청서 별도 확인 필요)</li>
+                    <li><strong>입찰 자격</strong>: 정보통신공사업(업종코드 0036) + 소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 동시 등록 중소기업, 직접생산확인증명서 보유 필수</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>S/W 명시 없음</strong>: 본 공고서(입찰 설명서)에는 구체적인 S/W 품목 목록이 포함되어 있지 않으며, 통합발주·상용SW 직접 구매 품목이 별도로 명시되지 않음</li>
+                    <li><strong>Red Hat 제품명 미확인</strong>: RHEL, OpenShift, Ansible, JBoss, Satellite 등 Red Hat 상용 제품명이 공고서 내 어디에도 명시되지 않음</li>
+                    <li><strong>경쟁 제품 명시 없음</strong>: VMware, Ubuntu, Oracle Linux, Rocky Linux 등 경쟁 제품도 명시되지 않아 현행 시스템 환경 파악 불가</li>
+                    <li><strong>순수 유지보수 용역</strong>: 사업 성격이 용역(정보시스템유지관리서비스)으로, 신규 S/W 도입·납품·구독 품목이 공고서에 별도 명시되지 않음</li>
+                    <li><strong>중소기업 제한</strong>: 20억 미만 SW사업으로 대기업·중견기업 참여 불가 — Red Hat 직접 입찰 불가, SI 파트너를 통한 접근 필요</li>
+                    <li><strong>RFP 미제공</strong>: 과업지시서·제안요청서 세부 내용이 본 텍스트에 포함되지 않아 현행 시스템 구성 및 유지보수 대상 S/W 목록 확인 불가</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>정보시스템 통합 유지보수 사업 특성</strong>: 대학 정보시스템 통합 유지보수 사업은 일반적으로 서버 OS(Linux/RHEL), WAS(JBoss EAP), 미들웨어 등 Red Hat 스택이 운영 환경에 포함될 가능성 있음</li>
+                    <li><strong>사업 규모</strong>: 약 8.5억원 규모의 멀티이어 사업으로, 유지보수 대상 시스템에 Red Hat 제품이 포함된 경우 구독 갱신·유지보수 기회로 연결 가능</li>
+                    <li><strong>제안요청서(RFP) 추가 확인 필요</strong>: 별첨 과업지시서·제안요청서를 통해 현행 시스템 구성(OS, WAS, 미들웨어) 및 유지보수 대상 S/W 목록 확인 시 Red Hat 제품 포함 여부 판단 가능</li>
+                    <li><strong>RFP에 명시된 Red Hat 제품명·수량</strong>: 본 공고서 텍스트 내 Red Hat(레드햇) 제품명 및 수량 명시 없음 — 제안요청서 원문 확인 필요</li>
+                    <li><strong>파트너 협력 기회</strong>: Red Hat이 직접 입찰 불가(대기업 제한)하므로, 중소 SI 파트너와 협력하여 유지보수 대상 내 Red Hat 제품 구독 갱신 및 지원 서비스 연계 제안 가능</li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00320684 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>한국교육시설안전원_2027년 교육시설통합정보망 통합유지보수 및 기능개선 용역 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>중간</strong><br>Linux 명시, Red Hat 상용 제품명 없음</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>교육부 및 16개 전국 시·도교육청, 전국 유·초·중등·대학·평생교육시설 담당자가 사용하는 <strong>교육시설통합정보망</strong>의 중단 없는 운영 보장</li>
+                    <li>관련 법령 및 지침 변경사항 반영, 신규 기능 추가 및 기존 기능 개선을 통한 통합정보망의 효율적 운영</li>
+                    <li>사용자 문의 및 요청사항에 대한 신속·정확한 대응으로 사용자 편의성 및 서비스 만족도 제고</li>
+                    <li>법정업무의 각 시기별 요구사항에 따른 운영지원업무 원활한 수행 및 대국민 포털(우리학교365) 안정적 운영 환경 구축</li>
+                    <li>예상 사용자: 내부 직원 100명, 타 기관 직원 약 22,000명, 일반 국민·기업 약 44,000명</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 3,325,800천원 (부가가치세 포함, 약 33억 2,580만 원)</li>
+                    <li><strong>사업 기간</strong>: 2027. 03. 01 ~ 2028. 02. 29 (약 1년)</li>
+                    <li><strong>사업 범위</strong>:
+                        <ul>
+                            <li>교육시설통합정보망 유지관리 및 운영지원 (부가서비스·연계 서비스 운영지원, 사용자 지원 체계 구축, 인수·인계 및 기술이전 체계 구축, 탑재·연계된 S/W 유지보수 및 운영 관리, 인프라 운영 관리)</li>
+                            <li>응용 SW 신규 기능 추가 및 기존 기능 개선 (공통분야, 안전점검, 내진보강사업, 안전인증, 시설현황, 환경개선, 신재생에너지 등)</li>
+                            <li>5개 영역, 34개 단위 업무, 289개 주요 세부 업무 대상 유지관리</li>
+                            <li>클라우드 인프라 운영관리 (서버 운영체제, 보안 및 백업, DR 서비스 등)</li>
+                        </ul>
+                    </li>
+                    <li><strong>주요 일정</strong>:
+                        <ul>
+                            <li>2027년 3월 ~ 2028년 2월: 유지보수 및 운영 (응용·상용 SW 운영·유지, 클라우드 및 인프라 운영·관리)</li>
+                            <li>기능개선: 공통분야, 법정업무, 시도지원업무, 신재생에너지 (분석/설계 → 구현/테스트 → 이행/시험운영 → 안정화 순서로 진행)</li>
+                            <li>계약 개시일이 2027. 3. 1. 이후인 경우, 2027. 3. 1. 이후 모든 전산 자원 비용 정산 필요</li>
+                            <li>정부 정책 및 예산 상황에 따라 계약 과정에서 조정 가능</li>
+                            <li>SLA 협약서: 계약 후 60일 이내 수립, 6개월 이상 시범운영</li>
+                        </ul>
+                    </li>
+                    <li><strong>기타</strong>: 대기업 참여 불가(소프트웨어 진흥법 제48조), 공동수급 불허, 하도급 총 계약금액의 50% 초과 불가, 재하도급 금지</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>수요기관</strong>: 한국교육시설안전원</li>
+                    <li><strong>담당 부서</strong>: 통합정보처</li>
+                    <li><strong>사업 담당자</strong>: 이영상 / TEL: 02-781-6884 / E-mail: youngsang@koies.or.kr</li>
+                    <li><strong>입찰 담당자</strong>: 한재성 / TEL: 02-781-0124 / E-mail: hjs0608@koies.or.kr</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <strong>※ 핵심 기술·비즈니스 요구사항</strong>
+                    <ul>
+                        <li><strong>인프라·아키텍처</strong>: 기존 H/W·S/W 인프라 자원(WEB, WAS, DB 등) 공동 활용, 별도 인프라 신규 구축 불가, 기존 운영 아키텍처 및 보안 정책 준수</li>
+                        <li><strong>클라우드</strong>: 현 CSP는 KT Cloud, MSP는 콘텐츠브릿지 (변경 제안 가능하나 모든 비용·책임 제안사 부담); KISA 클라우드 보안인증(CSAP) 획득 민간 클라우드 서비스 사용 필수; 24시간 보안관제 수행 공공 전용 클라우드 서비스 제공 필수</li>
+                        <li><strong>DB 백업</strong>: Oracle RMAN 백업·복구 지원; 운영환경 주 1회 Full 백업·매일 Incremental 백업·2주 이상 보관; 개발환경 월 1회 Full 백업·매일 Incremental 백업·1개월 이상 보관</li>
+                        <li><strong>재해복구(DRS)</strong>: 물리적으로 이격된 센터 간 재해복구체계 운영 관리, 24시간 이내 복구 지원</li>
+                        <li><strong>보안관제</strong>: 365일 24시간 전문 보안관제 서비스 제공; 정보보안기사, CISA, CISSP 등 자격 소지자 또는 보안관제 실무 경력자 구성</li>
+                        <li><strong>개발 표준</strong>: 전자정부 표준프레임워크(v5.1 이상 권장) 기반 개발 필수; 소프트웨어 개발보안(시큐어코딩) 적용; 행정안전부 소프트웨어 개발보안 가이드 준수</li>
+                        <li><strong>웹 접근성</strong>: 대국민포털(우리학교365) 웹 접근성 품질인증마크 획득 필수 (인증 비용 사업자 부담)</li>
+                        <li><strong>성능</strong>: 웹페이지 응답 3초 이내, CPU·메모리·디스크 평균 사용률 80% 이하 유지</li>
+                        <li><strong>장애 대응</strong>: 긴급 상황 8시간 이내, 일반 상황 12시간 이내 조치 완료; 원인분석 보고서 복구 후 48시간 이내 제출</li>
+                        <li><strong>SLA</strong>: 행정안전부 SLA 표준안 준용, A4등급(권고)</li>
+                        <li><strong>개인정보 보호</strong>: 위치정보·패스워드·Cookie 암호화 저장, 고유식별정보 등 법정 암호화 대상 항목 안전한 알고리즘 적용</li>
+                        <li><strong>사업관리자(PM)</strong>: 주사업자 소속 필수, 공고일 전부터 재직 중인 자, 사업수행 경력 10년 이상, 사업비 이상 프로젝트 PM 수행 경력자, 상주 운영 필수</li>
+                        <li><strong>기타</strong>: 범정부 정보자원관리시스템(IRM) 등록·현행화 지원 의무; SW사업정보 저장소(www.spir.kr) 데이터 작성·제출 의무; 중대재해처벌법에 따른 안전보건관리계획 수립 및 의무 이행</li>
+                    </ul>
+                    <strong>※ 구매·통합발주 S/W 목록 (명시된 제품명 및 수량)</strong>
+                    <ul>
+                        <li><strong>인프라현황 SW</strong>: 2EA, 16EA, 32EA (각 항목별 용도·규격은 보안 비공개)</li>
+                        <li><strong>신재생에너지 연계 서비스 이중화 도입 (ICR-018)</strong>:
+                            <ul>
+                                <li>API Gateway 1식(4Core) — 기 도입 제품과 동일 제품으로 증설</li>
+                                <li>WAS (Apache Tomcat, 4vCore 기준) 1식 추가</li>
+                                <li>DBMS (CUBRID) 1식 추가</li>
+                                <li>배포관리 솔루션 (SoftManager) Agent 라이선스 1식 추가 도입</li>
+                            </ul>
+                        </li>
+                        <li><strong>검색솔루션</strong>: Repia — 기 운영 중</li>
+                        <li><strong>배포관리 솔루션</strong>: Soft Manager — 기 운영 중</li>
+                        <li><strong>통합 자원 모니터링 서비스</strong>: watchAll SMS — 기 도입</li>
+                        <li><strong>협업형 디자인 도구</strong>: Figma — 기 도입</li>
+                        <li><strong>메타관리 솔루션</strong>: Smeta — 기 도입</li>
+                        <li><strong>ERD 도구</strong>: ERWIN — 기 도입</li>
+                        <li><strong>알림톡 기능</strong>: iMailer — 기 운영 중</li>
+                        <li><strong>주 DB</strong>: Oracle (Oracle RMAN 백업·복구 포함)</li>
+                        <li><strong>연계 DB</strong>: CUBRID (신재생에너지 연계, 1식 추가)</li>
+                        <li><strong>HW</strong>: 2식, 1식, 20식, 1식, 1식 (보안 비공개)</li>
+                        <li><strong>클라우드 현황</strong>: 보안을 위해 비공개</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>Red Hat 상용 제품 직접 명시 없음</strong>: RFP 전체에 걸쳐 RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품에 대한 직접적인 언급이 전혀 없음. 도입 품목으로도 명시되지 않음.</li>
+                    <li><strong>기존 환경 고정 (변경 제안 시 비용 전가)</strong>: 현 CSP는 KT Cloud, MSP는 콘텐츠브릿지로 고정되어 있으며, 변경 제안 시 모든 비용·책임이 제안사 부담으로 전환되어 사실상 환경 변경이 어려움.</li>
+                    <li><strong>KISA CSAP 인증 필수</strong>: 민간 클라우드 서비스 사용 시 KISA 클라우드 보안인증(CSAP) 획득 서비스만 허용됨. Red Hat 제품이 해당 인증을 보유하지 않으면 적용 불가.</li>
+                    <li><strong>기존 아키텍처 및 보안 정책 준수 의무</strong>: 별도 인프라 신규 구축이 불가하며, 기존 운영 아키텍처·보안 정책을 그대로 준수해야 하므로 신규 Red Hat 플랫폼 도입 여지가 협소함.</li>
+                    <li><strong>Oracle DB 중심 환경</strong>: 주 DB로 Oracle이 명시되어 있고, Oracle RMAN 백업·복구 지원이 필수로 요구됨. Red Hat 데이터 관련 제품(예: AMQ, Data Grid)의 직접 적용 여지가 낮음.</li>
+                    <li><strong>경쟁·대체 미들웨어 명시</strong>: WAS로 Apache Tomcat이 신재생에너지 연계 서비스에 직접 명시 및 도입 대상으로 확정되어 있음. JBoss EAP 등 Red Hat WAS 제안 여지 없음.</li>
+                    <li><strong>특정 개방형 기술 종속 배제 권고</strong>: 부득이한 경우를 제외하고 특정 기술에 종속되지 않는 개방형 기술로 구현하도록 권고하고 있어, Red Hat 단독 제품 제안의 명분이 약함.</li>
+                    <li><strong>대기업 참여 불가·공동수급 불허</strong>: 소프트웨어 진흥법 제48조에 따라 대기업 참여 불가, 공동수급 불허. Red Hat Korea가 직접 사업자로 참여하기 어려운 구조.</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>RFP 내 Red Hat 상용 제품 명시 현황</strong>: RFP 전체에 RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품명이 단 한 건도 명시되지 않음. (판정 근거: 상용 제품 미명시)</li>
+                    <li><strong>Linux 운영체제 적용 가능성</strong>: 서버용 운영체제로 Linux(UNIX, Windows Server, Android, iOS 등과 함께)가 적용 대상으로 명시되어 있어 RHEL 계열 제안 가능성이 열려 있음. 단, 특정 Linux 배포판 지정 없음.</li>
+                    <li><strong>클라우드 플랫폼 제안 여지</strong>: 클라우드 항목에서 IaaS, PaaS, SaaS 적용계획이 기재되어 있어, OpenShift(PaaS/컨테이너 플랫폼) 등 Red Hat 클라우드 솔루션 제안 가능성이 이론적으로 존재함. 단, CSAP 인증 조건 충족 필요.</li>
+                    <li><strong>오픈소스 소프트웨어 설치 허용</strong>: RFP에 "오픈소스 소프트웨어 설치 요청 시 MSP 협의 하에 설치 가능"이 명시되어 있어, Red Hat 계열 오픈소스 솔루션의 도입 협의 여지가 있음.</li>
+                    <li><strong>자동화·운영관리 니즈 존재</strong>: 클라우드 인프라 운영관리, 보안관제, 형상·배포관리, 모니터링 등 운영 자동화 수요가 있어 Ansible Automation Platform 등 제안 가능성이 있음. 단, 현재는 Soft Manager, watchAll SMS 등 기 도입 솔루션이 운영 중.</li>
+                    <li><strong>간접 영업 기회 (파트너 채널)</strong>: 대기업 참여 불가·공동수급 불허 조건으로 Red Hat이 직접 입찰 불가하나, 사업을 수주하는 중소 SI 사업자에게 RHEL 등 상용 SW 라이선스를 간접 공급하는 채널 영업 기회 존재.</li>
+                    <li><strong>종합 판단</strong>: Red Hat 상용 제품이 도입·유지보수 대상으로 명시된 사례 없음. Linux 서버 환경·클라우드(IaaS/PaaS) 활용 계획이 있어 RHEL·OpenShift 제안 여지는 있으나, 기존 KT Cloud 환경 고정·CSAP 인증 조건·기존 아키텍처 준수 의무 등으로 실질적 도입 가능성은 제한적임. <strong>제안 가능성: 중간</strong></li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

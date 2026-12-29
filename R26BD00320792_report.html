@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00320792 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>농촌진흥청_2027년 AI이삭이 서비스 운영 사업 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color=red>낮음<br>S/W 납품 없는 순수 운영·개발 용역</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>농촌진흥청이 개발·운영 중인 생성형 AI 기반 농업기술 상담 서비스 「AI이삭이」의 2027년도 운영 및 기능 고도화 사업</li>
+                    <li>RAG(검색증강생성) 기반 농업전문지식 확충, MCP/A2A 기반 외부 농업정보 연계 확대, 초개인화 영농지원, 국산 AI 모델 도입, 앱·웹 편의성 개선, 보안 강화 등 6개 중점과제 수행</li>
+                    <li>앱 다운로드 약 2만 명, 활성이용자 5,000명 수준의 현행 서비스를 고도화하여 농업인의 일상적 AI 활용 확대 및 디지털 격차 해소가 목표</li>
+                    <li>'AI 민주정부 실현' 국정과제의 30대 핵심과제 중 하나인 「농업분야 현안해결 농업특화 AI」로 선정된 사업</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 624백만원 (부가가치세 포함)</li>
+                    <li><strong>사업 기간</strong>: 계약일로부터 ~ 2027년 12월 31일</li>
+                    <li><strong>사업 범위</strong>: AI이삭이 서비스 운영·유지관리 및 기능 고도화 (RAG 고도화, MCP/A2A 에이전트 연계 확대, 초개인화, 국산 AI모델 적용, 앱·웹 개선, 보안강화)</li>
+                    <li><strong>계약 방식</strong>: 중소기업자간 제한경쟁입찰 (협상에 의한 계약), 조달청 주관</li>
+                    <li><strong>주요 일정</strong>: M1 착수 → M1~M2 분석 → M2~M4 화면설계 → M3~M12 기능 개발 및 운영·유지관리 (보안점검 월 1회, 주간/월간 보고회)</li>
+                    <li><strong>입찰 자격</strong>: 소프트웨어사업자(업종코드 1468), 직접생산확인증명서[정보시스템유지관리서비스] 보유 중소기업, 대기업·중견기업 참여 불가</li>
+                    <li><strong>현재 인프라</strong>: 민간 클라우드 운영 (WEB서버 1, WAS서버(Kubernetes) 1, Jenkins서버 1, 모니터링서버 1, GPU서버 1, DB서버(DBaaS) 1 — 총 6대)</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>사업 책임자</strong>: 정환석 (전산사무관)</li>
+                    <li><strong>소속 부서</strong>: 농촌진흥청 농업지능데이터팀</li>
+                    <li><strong>연락처</strong>: Tel. 063-238-0551 / Fax. 063-238-1760</li>
+                    <li><strong>이메일</strong>: xpertstone@korea.kr</li>
+                    <li><strong>사업 담당자</strong>: 김성종 (전산주사)</li>
+                    <li><strong>연락처</strong>: Tel. 063-238-0553 / Fax. 063-238-1760</li>
+                    <li><strong>이메일</strong>: gogojong2@korea.kr</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>[기능 고도화 — RAG]</strong> RAG 답변 품질 분석 및 문서 메타데이터 관리 기능 개선, 벡터스토어 하이브리드 검색·재순위화 기능 구현</li>
+                    <li><strong>[기능 고도화 — 에이전트]</strong> 멀티에이전트 기반 오케스트레이터 구현(의도분석·RAG/MCP 도구 선택·통합 답변 생성), 농업 공공데이터 MCP 연계 확대, 웹검색 기능, A2A 기반 외부 AI 에이전트 연계</li>
+                    <li><strong>[기능 고도화 — 초개인화]</strong> 영농일지 자동 작성·활용 개선, 농가정보 기반 개인화 AI 상담, 경영진단 고도화</li>
+                    <li><strong>[기능 고도화 — AI 모델]</strong> 국산 AI 모델 도입·최적화(문서 임베딩·질문의도 파악·답변생성), 멀티모달(음성·이미지) 상담 고도화</li>
+                    <li><strong>[기능 고도화 — 앱·웹]</strong> 공공 앱·웹 인터페이스 표준 적용, 알림·팝업·앱 푸시 기능 개선, 농업위성 공간정보 표출, 모바일 위젯 개발, 기관 홈페이지 연계용 웹 개편</li>
+                    <li><strong>[운영·유지관리]</strong> AI이삭이 서비스 전체(앱·웹·AI 상담·DB·MCP 연계 프로그램 등) 유지관리, 상시 모니터링, 장애 대응 및 복구, 보안 취약점 개선</li>
+                    <li><strong>[보안]</strong> 입출력 가드레일 최적화, AI 시스템 보안 점검(AI 레드티밍 결과 재점검), 개인정보 관리체계 구축, 소스코드 보안약점 진단</li>
+                    <li><strong>[구매 명시 S/W]</strong>: RFP 내 통합발주 또는 직접구매 대상으로 명시된 상용 S/W 품목 없음. 개발 프레임워크로 Next.js, React, FastAPI 등 오픈소스 기술 스택이 언급되나, 별도 구매 품목으로 명시된 사항 없음.</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>[S/W 납품 없음]</strong> 본 사업은 순수 운영·유지관리 및 기능개발 용역 사업으로, 상용 S/W 구매·납품 품목이 RFP 어디에도 명시되어 있지 않음. 클라우드 인프라 임차 및 AI 이용료는 별도 사업으로 추진한다고 명시됨.</li>
+                    <li><strong>[Red Hat 상용 제품 미명시]</strong> RHEL, OpenShift, Ansible, JBoss EAP, Satellite 등 Red Hat 상용 제품명이 현행 시스템 구성, 유지관리 대상 S/W 목록, 운영 환경 어디에도 등장하지 않음.</li>
+                    <li><strong>[SW 운영현황 비공개]</strong> SW 운영현황(시스템 구성도, 전산자원 보유현황 등 상세 자료)은 비공개로 입찰 참여업체의 기관 방문 열람만 가능하여, 현재 Red Hat 제품 운영 여부를 RFP 텍스트만으로 확인 불가.</li>
+                    <li><strong>[기술 스택 — 오픈소스/비RH]</strong> 개발 프레임워크로 Next.js, React, FastAPI(Python), TypeScript 등이 명시되어 있으며, WAS 서버 환경은 Kubernetes(쿠버네티스) 기반이나 OpenShift가 아닌 일반 K8s로 운영되는 것으로 추정됨. RHEL 및 경쟁 OS도 별도 명시 없음.</li>
+                    <li><strong>[중소기업 제한 입찰]</strong> 대기업·중견기업 참여 불가 조건으로, Red Hat이 직접 입찰 참여 불가 구조.</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>[RFP 내 Red Hat 제품명 명시 없음]</strong> RFP 전문에 RHEL, OpenShift, JBoss, Ansible 등 Red Hat 상용 제품명이 단 한 건도 등장하지 않음.</li>
+                    <li><strong>[간접 기회 — Kubernetes/컨테이너]</strong> 현행 WAS 서버가 Kubernetes 기반으로 운영 중이며, 향후 AI 에이전트·MCP 연계 확대 등으로 컨테이너 플랫폼 고도화 필요성이 발생할 경우 OpenShift 제안 여지가 이론적으로 존재하나, 본 사업 범위 내에서는 해당 없음.</li>
+                    <li><strong>[간접 기회 — Linux/서버 OS]</strong> RFP에 Linux 서버 운영체제 항목이 기술 적용 계획표에 포함되어 있으나, 특정 배포판이 명시되지 않아 RHEL 사용 여부 불명확. 단, 본 사업에서 OS 구매 또는 변경 계획은 없음.</li>
+                    <li><strong>[간접 기회 — 자동화]</strong> 운영·배포 관리(Jenkins 활용 중), 보안 패치 적용, 모니터링 등의 자동화 필요성이 존재하나, Ansible Automation Platform 도입을 명시한 요구사항 없음.</li>
+                    <li><strong>[종합 판단]</strong> 현 시점에서 Red Hat 제품을 직접 제안할 수 있는 명확한 근거가 없으며, 간접적 제안 여지도 사업 구조상(순수 용역, SW 미납품) 현실적으로 낮음. 비공개인 SW 운영현황 열람 후 Red Hat 제품 운영 여부를 재확인할 필요 있음.</li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
