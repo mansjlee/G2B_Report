@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BK01930652 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>국방드론본부_국방 소형드론 경량화 암호모듈 (AI 시스템용) 적용 실증 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="red">낮음<br>S/W 납품 無·RH 제품 미명시</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>국방 소형드론 운용 시 발생하는 비행 제어 데이터, 위치 정보, 정찰 영상 등 민감 군사정보를 보호하기 위해, 소형화·경량화된 암호기술(경량암호, 동형암호) 및 AI 기술을 접목한 드론 통합 보안체계를 구축·실증하는 국방실험사업</li>
+                        <li>드론-FC(비행제어기)-GCS(지상통제장치)-데이터 저장서버 전 구간에 걸쳐 암호화 적용으로 군사정보 유출 원천 차단</li>
+                        <li>동형암호화 AI 서버 기반의 암호화 RAG AI 에이전트 및 암호화 벡터DB를 활용하여 감시정찰 데이터의 안전한 저장·검색·지휘결심 지원 기능 구현</li>
+                        <li>1단계(인프라 구축) + 2단계(SW/HW 기술 개발 및 실증)로 구분 추진</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 총 1,473,000,000원 (1단계: 573,000,000원 / 2단계: 900,000,000원)</li>
+                        <li><strong>사업 기간</strong>: 계약일 ~ 2027년 12월 31일 (약 11개월)</li>
+                        <li><strong>사업 범위</strong>: ① 경량암호 탑재 드론 및 GCS 도입(2식), 이동형 키 주입기(1식), GCS보안 게이트웨이 서버(1식), 동형암호화 AI서버(1식), 클라이언트 PC(1식) 등 HW 도입 및 설치 ② 경량암호 모듈 연동 SW 개발, 동형암호화 검색·AI 에이전트·벡터DB SW 개발 ③ 실증 시험평가 및 보안성 검증</li>
+                        <li><strong>주요 일정</strong>: 제안요청설명회 2027년 1월 6일(수) 09:00~13:00, 경기대진테크노파크 소강당 / 1단계(착수~M+1): 착수보고·요구분석·설계·HW 설치 / 2단계(M+2~M+10): 기술구현·고도화·시험평가·종결</li>
+                        <li><strong>발주 방식</strong>: 협상에 의한 계약 / 통합발주(분리발주 예외) / 중소 소프트웨어사업자 단독 입찰(20억 미만)</li>
+                        <li><strong>수요기관</strong>: 국방드론본부 (실증관리과)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>담당 부서</strong>: 국방드론본부 실증관리과</li>
+                        <li><strong>담당자 1</strong>: 종합담당 소령 민향원 / 이메일: gidejrdl13@naver.com / 연락처: 010-8844-7391</li>
+                        <li><strong>담당자 2</strong>: 상사 박재현 / 이메일: n11-510743@mnd.go.kr / 연락처: 010-5070-4365</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[기술 요구사항]</strong>
+                            <ul>
+                                <li>경량암호(KCMVP 검증필 알고리즘) 기반 드론-GCS 간 실시간 암호통신 및 비행제어기(FC) 저장 데이터 암호화</li>
+                                <li>CKKS 계열 동형암호(복호화 없이 암호문 상태로 연산) 기반 데이터 저장·검색·AI 추론 체계 구축</li>
+                                <li>암호화 RAG 기반 AI 에이전트(소형 LLM, 폐쇄망 동작) 및 동형암호화 벡터DB 구현</li>
+                                <li>이동형 키 주입기(Android 기반)를 통한 오프라인 암호키 주입 및 키 관리 체계</li>
+                                <li>전체 시스템 폐쇄망·온프레미스 환경에서 외부 인터넷 연결 없이 운용</li>
+                                <li>보안장애 시 평문 우회 없이 실패폐쇄(Fail-Close) 방식 동작 필수</li>
+                                <li>군 보안 요구사항(국방보안업무훈령, KCMVP, CC인증 등) 전면 준수</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 통합발주 대상]</strong>
+                            <ul>
+                                <li>암호화 RAG AI 에이전트 솔루션 1식 (직접구매 제외, 통합발주 / 별지41 직접구매 대상 상용SW 구매계획 명시)</li>
+                                <li>CKKS 계열 동형암호 라이브러리 영구사용권 (GCS보안 게이트웨이 서버 및 동형암호화 AI서버 각 1식 포함)</li>
+                                <li>암호화 벡터DB 소프트웨어 (동형암호화 AI서버 내 논리적 SW 구성요소, 1식)</li>
+                                <li>이동형 키 주입기용 키 주입 소프트웨어 (Android 기반, 1식)</li>
+                                <li>클라이언트 PC 운영·사용자 소프트웨어 (Windows 11 Pro 이상, 1식)</li>
+                            </ul>
+                        </li>
+                        <li><strong>[HW 도입 목록]</strong>
+                            <ul>
+                                <li>경량암호 탑재 드론 및 GCS: 2식 (소형드론·FC·GCS·경량암호모듈 포함)</li>
+                                <li>이동형 키 주입기: 1식 (Android 터치스크린 단말)</li>
+                                <li>GCS보안 게이트웨이 서버: 1식 (4U GPU 서버, AMD EPYC 9334급×2, NVIDIA L40S×1, RAM 128GB, NVMe SSD 1.92TB×1 + SSD 3.84TB×1, OS: Rocky Linux 10)</li>
+                                <li>동형암호화 AI서버: 1식 (4U GPU 서버, Intel Xeon 6747P급×2, NVIDIA RTX PRO 6000×2, RAM 512GB, NVMe SSD 1.92TB×1 + SSD 3.84TB×4, OS: Rocky Linux 10)</li>
+                                <li>클라이언트 PC: 1식 (Intel Core Ultra 9 285K급, RAM 16GB, NVMe SSD 512GB, 모니터 27인치 QHD×2, OS: Windows 11 Pro)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RH 상용 제품 미명시</strong>: RFP 전반에 걸쳐 RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품명이 단 한 건도 명시되어 있지 않음</li>
+                        <li><strong>경쟁 OS 명시 (Rocky Linux 10)</strong>: GCS보안 게이트웨이 서버(ECR-04) 및 동형암호화 AI서버(ECR-05) 모두 운영체제로 "Rocky Linux 10 또는 동등 이상의 수요자 승인 Linux 운영체제"를 명시. Rocky Linux는 RHEL 호환 커뮤니티 배포판으로 RHEL 대체 가능성이 있으나, 발주처가 Rocky Linux를 기준으로 명시하여 RHEL 전환 여지가 매우 낮음</li>
+                        <li><strong>클라이언트 OS는 Windows</strong>: 클라이언트 PC는 Windows 11 Pro 이상 명시로 RHEL 제안 불가</li>
+                        <li><strong>순수 개발·실증 사업 성격</strong>: 사업의 핵심은 암호모듈 SW 개발 및 실증으로, 상용 미들웨어·플랫폼 구매가 사업의 본질이 아님. 도입 SW는 암호 특화 솔루션(동형암호 라이브러리, AI 에이전트, 벡터DB)으로 Red Hat 제품군과 무관</li>
+                        <li><strong>폐쇄망·군 보안 환경</strong>: 군 부대 내 폐쇄망·온프레미스 환경으로 외부 솔루션 추가 도입이 극히 제한되며, 군 보안적합성 검증(KCMVP, CC인증) 필수로 Red Hat 신규 제품 제안 여지 없음</li>
+                        <li><strong>중소기업 단독 입찰 사업</strong>: 20억 미만 중소 소프트웨어사업자 단독 입찰로 Red Hat이 직접 입찰 불가한 구조</li>
+                        <li><strong>컨테이너·PaaS 요구사항 없음</strong>: OpenShift, Kubernetes, Ansible 등 Red Hat 핵심 솔루션이 적용될 수 있는 컨테이너 플랫폼·자동화·클라우드 관련 요구사항 없음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP에 명시된 Red Hat 제품·수량: 없음</strong> — RFP 전체에 Red Hat 상용 제품명(RHEL, OpenShift, JBoss, Ansible 등)이 전혀 기재되어 있지 않음</li>
+                        <li><strong>Linux 서버 2식 도입 사실</strong>: GCS보안 게이트웨이 서버 1식 + 동형암호화 AI서버 1식에 Linux OS가 필요하나, 양쪽 모두 "Rocky Linux 10"으로 기준 OS가 명시되어 있어 RHEL 제안의 실질적 여지는 거의 없음</li>
+                        <li><strong>이론적 RHEL 전환 여지 (매우 낮음)</strong>: "동등 이상의 수요자 승인 Linux 운영체제" 조항이 있어 기술적으로는 RHEL 제안이 불가능하지는 않으나, Rocky Linux 10이 기준으로 명시된 상황에서 수요자 승인 가능성이 낮고 비용 경쟁력도 불리함. 실질적 영업 기회로 보기 어려움</li>
+                        <li><strong>종합 판단</strong>: Red Hat 상용 제품이 도입·유지보수·운영 대상으로 명시된 항목이 전혀 없으며, 경쟁 OS(Rocky Linux)가 명시되고, 사업 특성상 암호·AI 특화 솔루션 개발이 핵심인 국방 실증사업으로 Red Hat 제품 제안 기회 없음</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

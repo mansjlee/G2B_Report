@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00321249 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>지역상생발전기금조합_지방소멸대응기금 사업관리시스템 2.0 고도화 구축 사업 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color=red>중간<br>RHEL 명시 없이 Rocky Linux 또는 RHEL 선택 구조</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td><ul>
+                    <li>전국 125개 지방자치단체(광역 15·기초 110)가 운용 중인 지방소멸대응기금(5개년 누적 4조 7,500억 원) 사업을 AI 기반으로 통합 관제·관리하는 차세대 시스템(2.0) 구축</li>
+                    <li>기존 엑셀 수기 취합 방식을 폐지하고, ① 분기 집행액 간편 입력(마감 잠금·증빙 정정승인), ② 성과분석보고서 AI 자동입력, ③ 6개년(734권) 투자계획서 원문 보관·세부사업 자동분류, ④ 시·군·구 전 과정 통합맵(운영관리 집중) 및 ⑤ 국회·감사원 대외 요구자료 자동 산출 등 지능형 통합 관리체계 신규 구축</li>
+                    <li>CSAP '중' 등급 이상 공공 전용 민간클라우드 독립 VPC(5대 서브넷 분리) 기반 폐쇄형 Private AI 환경 구축을 통해 비공개 행정자료 외부 반출을 원천 차단</li>
+                    <li>수기 엑셀 취합 폐지 → 지자체 입력부담 대폭 경감 및 데이터 무결성 100% 보증, 대외(국회·감사원) 자료 대응 시간 단축</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td><ul>
+                    <li><strong>사업 예산</strong>: 1,034,000,000원(부가가치세 포함) / 추정가격(공급가액) 940,000,000원(부가세 별도) · 클라우드 1차년도 이용료 1.05억 원 포함 / 법정 감리비 1.20억 원 분리발주</li>
+                    <li><strong>사업 기간</strong>: 계약일로부터 10개월 이내 (착수 2027년 2월 예정, 서비스 전면 개통 2027년 12월 예정 / 개발·구축 8개월 + 시범운영·안정화 2개월)</li>
+                    <li><strong>사업 범위</strong>: ① 지자체 간편 입력·확인 웹 포털(5대 업무분류 29개 화면·187개 단위기능, 804.0 FP) ② 폐쇄형 Private AI 및 7대 AI 기능(LLM 엔진, 하이브리드 RAG, 벡터DB) ③ GIS 통합 상황판·시군구 통합맵 ④ 대내외 연계 및 배치(32개) ⑤ 6개년(734권) 계획서 DB화 ⑥ 공공 클라우드 인프라(IaaS/PaaS) 구축 ⑦ 준공 후 1년 무상 하자보수 + 2차년도 유상 유지관리</li>
+                    <li><strong>주요 일정</strong>: 입찰 방법 제한경쟁(조달청 중앙조달 의뢰·발주기관 자체평가), 협상에 의한 계약(기술 90% + 가격 10%) / 중소기업 전용(대기업·중견기업 참여 제한) / 공동수급 허용(대표사 포함 5인 이하) / 2단계 법정 의무감리(설계단계·종료단계) 대상</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td><ul>
+                    <li><strong>수요기관</strong>: 지역상생발전기금조합 (한국지방재정공제회 소멸기금관리부)</li>
+                    <li><strong>담당 부서</strong>: 소멸기금관리부</li>
+                    <li><strong>직위/성명</strong>: 차장 / 김경록</li>
+                    <li><strong>전화번호</strong>: 02-3274-2567</li>
+                    <li><strong>이메일</strong>: krkim@lofa.or.kr</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td><ul>
+                    <li><strong>[핵심 기술 요구사항]</strong></li>
+                    <li>CSAP '중' 등급 이상 공공 전용 민간클라우드(IaaS/PaaS) 기반 독립 VPC(5대 서브넷: DMZ·업무·AI·DB·보안관리) 구축, Default Deny 경계보안 적용</li>
+                    <li>공공 클라우드 폐쇄형 Private AI 인프라: GPU 가속 인스턴스(NVIDIA A100 또는 L4 24GB 2-Way 동등 이상), vLLM 추론 프레임워크, 오픈소스 sLLM, 하이브리드 RAG(BM25+벡터, 검색 정확도 95% 이상)</li>
+                    <li>벡터 DB: Milvus, pgvector, Qdrant 등 고성능 벡터 검색 엔진(폐쇄형 DB 서브넷 내 구축), 행 단위 접근제어(RLS)·RBAC 적용</li>
+                    <li>관계형 DB: 오픈소스 RDBMS(PostgreSQL 등) 또는 국산 상용 DBMS(Multi-AZ HA·파티셔닝 지원), 엔터프라이즈 Cloud DB for PostgreSQL(Active-Standby Multi-AZ HA)</li>
+                    <li>서버 OS: 최신 공공 표준 엔터프라이즈 Linux 배포판(<strong>Rocky Linux 또는 RHEL 최신 안정 버전</strong>), 웹서버 Apache/Nginx, 공공 표준 엔터프라이즈 WAS</li>
+                    <li>HWP·HWPX·PDF 표 구조 고속 추출 문서 파싱 라이브러리, GIS 맵 엔진(GeoServer, Leaflet, OpenLayers 등)</li>
+                    <li>불변성 오브젝트 스토리지(WORM 50TB), 고성능 블록 스토리지(SSD), 일일 자동 백업·마감 스냅샷·원격지 소산 복구</li>
+                    <li>전자정부 표준프레임워크 최신 버전 적용, RBAC 기반 사용자 권한 관리, TLS 1.3 전 구간 암호화, KCMVP 검증필 암호모듈(ARIA·SEED 등) 저장 암호화</li>
+                    <li>AI 입·출력 가드레일(프롬프트 인젝션·금칙어 차단, 개인정보 마스킹, 길이·속도 제한), 1차 AI 레드티밍 시험 필수 이행</li>
+                    <li>국정원 보안성 검토(2026.11.26.) 보완 3건(파인튜닝 공통데이터 한정·AI 레드티밍·AI 구성요소 폐기 삭제절차) 100% 이행</li>
+                    <li><strong>[구매 명시 S/W - 통합발주 포함]</strong></li>
+                    <li>서버 운영체제: <strong>Rocky Linux 또는 RHEL 최신 안정 버전</strong> (수량 명시 없음, 클라우드 가상 인스턴스 기반으로 별도 H/W 구매 없음 — 가상·관리형 자원으로 구성)</li>
+                    <li>공공 표준 엔터프라이즈 WAS: 수량 명시 없음 (WAS #1·2 이중화 구성)</li>
+                    <li>엔터프라이즈 Cloud DB for PostgreSQL(Active-Standby Multi-AZ HA): 수량 명시 없음</li>
+                    <li>벡터 DB(Milvus/pgvector/Qdrant 등): 수량 명시 없음</li>
+                    <li>vLLM 등 LLM 추론 프레임워크(오픈소스): 수량 명시 없음</li>
+                    <li>불변성 오브젝트 스토리지(WORM 50TB): 1식</li>
+                    <li>유료 상용 백신 소프트웨어(자동 업데이트): 전 가상서버 적용 (수량 명시 없음)</li>
+                    <li>※ 본 사업은 별도 물리장비(H/W) 구매 없이 클라우드 가상·관리형 자원으로 구성하며, 클라우드 서비스 이용료(1차년도 약 1.05억 원)는 사업비 내 주사업자 부담</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td><ul>
+                    <li><strong>S/W 구매 구조의 불확실성</strong>: 본 사업은 클라우드 IaaS/PaaS 기반 구축으로 별도 물리장비(H/W) 구매가 없으며, 소프트웨어도 클라우드 가상·관리형 자원으로 구성. 조달쇼핑몰을 통한 RHEL 상용 라이선스 직접 구매 품목으로 명시되어 있지 않음</li>
+                    <li><strong>Rocky Linux 병기</strong>: ECR-002(시스템 운영 SW 구성 사항)에서 서버 OS를 "<strong>Rocky Linux 또는 RHEL 최신 안정 버전</strong>"으로 명시하여 경쟁 커뮤니티 배포판(Rocky Linux)이 동등 선택지로 제시됨. Rocky Linux 선택 시 Red Hat 상용 구독 수익 발생 없음</li>
+                    <li><strong>중소기업 전용 사업</strong>: 소프트웨어 진흥법 제48조에 따라 대기업·중견기업 참여 전면 제한. Red Hat Korea가 직접 입찰 불가능하며, 중소 SI 파트너를 통한 간접 제안만 가능</li>
+                    <li><strong>오픈소스 지향 환경</strong>: PostgreSQL, Milvus/pgvector, GeoServer, Leaflet, vLLM, Python 등 오픈소스 기반 기술 스택 위주로 구성되어 있어 상용 소프트웨어 추가 도입 여지가 제한적</li>
+                    <li><strong>JBoss/EAP 명시 없음</strong>: WAS를 "공공 표준 엔터프라이즈 WAS"로만 표현하고 JBoss EAP, JBoss 등 Red Hat 제품명을 명시하지 않음</li>
+                    <li><strong>Red Hat 상용 제품명 구매 품목 미확정</strong>: RFP 전반에 걸쳐 RHEL, OpenShift, Ansible, Satellite, AAP 등 Red Hat 상용 제품명이 구매·납품 품목으로 확정 명시되지 않음</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td><ul>
+                    <li><strong>RHEL 제안 가능성 (핵심 기회)</strong>: ECR-002에서 서버 OS를 "<strong>Rocky Linux 또는 RHEL 최신 안정 버전</strong>"으로 명시. RHEL이 선택지로 명시된 만큼, SI 파트너를 통해 RHEL 구독 제안 가능. Rocky Linux 대비 엔터프라이즈 지원·보안패치·CSAP 환경 적합성을 강조한 차별화 제안 전략 유효</li>
+                    <li><strong>공공 엔터프라이즈 Linux 요건 부합</strong>: "최신 공공 표준 엔터프라이즈 Linux 배포판", "최신 보안 패치 유지" 요건이 명시되어 있어, Red Hat Enterprise Linux(RHEL)의 엔터프라이즈 지원 체계(Extended Support, 보안패치 SLA)가 경쟁 우위 요소로 작용 가능</li>
+                    <li><strong>공공 클라우드 환경 내 RHEL 운영</strong>: CSAP '중' 등급 이상 공공 전용 민간클라우드(예: NCP, KT Cloud, Naver Cloud 등) 환경에서 RHEL 클라우드 구독(BYOS/BYOL) 형태 적용 가능성 존재</li>
+                    <li><strong>Ansible Automation Platform(AAP) 제안 여지</strong>: 전국 125개 지자체 대상 시스템 배포·관리 자동화, OS 보안패치 자동화(Satellite 연계), 클라우드 인프라 형상관리 등에 Ansible 활용 가능. RFP 내 자동화 요구(배치 32개, 자동 백업·스냅샷, 보안패치 관리 등)와 부합</li>
+                    <li><strong>OpenShift 제안 여지</strong>: 컨테이너 기반 WEB/WAS Auto-scaling 이중화, Private AI 추론 서버 오케스트레이션, 마이크로서비스 아키텍처 구성 등 컨테이너·Kubernetes 기반 플랫폼 수요 존재. 단, RFP에 Kubernetes/OpenShift 명시 없어 추가 제안 형태</li>
+                    <li><strong>파트너 협력 기회</strong>: 중소기업 전용 사업이므로 Red Hat 공인 파트너(VAR·SI)를 통한 RHEL 구독 공급·제안이 핵심 채널. 파트너 영업 활동 지원 필요</li>
+                    <li><strong>RFP 내 Red Hat 제품명·수량 명시 현황</strong>:
+                        <ul>
+                            <li>RHEL(Red Hat Enterprise Linux): ECR-002에 "Rocky Linux 또는 RHEL 최신 안정 버전"으로 1회 선택 옵션 명시 — 수량 미확정</li>
+                            <li>JBoss / JBoss EAP / OpenShift / Ansible / Satellite 등 기타 Red Hat 상용 제품: RFP 전반에 걸쳐 명시 없음</li>
+                        </ul>
+                    </li>
+                    <li><strong>판정 근거 요약</strong>: RHEL이 선택 옵션으로 병기되었으나, 구매 품목으로 확정·명시되지 않고 Rocky Linux와 동등 선택지로 제시됨. 상용 제품이 도입 확정된 "높음" 조건에는 미달하나, RHEL 제안 여지가 명확하여 "중간" 판정. 파트너를 통한 적극적 RHEL 채택 유도 활동 필요</li>
+                </ul></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00321117 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>식품의약품안전처_의약품 AI 심사 및 산업지원 체계 구축(2차) - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange">낮음<br>S/W 분리발주, RH 제품명 없음</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>식품의약품안전처가 발주하는 의약품 AI 허가·심사 자동화 체계 2차 구축 사업</li>
+                        <li>1차 사업 성과를 기반으로 AI 심사 대상을 바이오의약품·신약 등으로 확대하고, 의약품 맞춤형 AI 모델 v2.0(120B+급) 완성을 목표로 함</li>
+                        <li>주요 3대 전략: ① AI 기반 대국민·산업지원 서비스 확대, ② 지능형 허가·심사 도구 2세대 구축, ③ 허가·심사 맞춤형 AI 인프라 구축</li>
+                        <li>국가 AI 프로젝트(AI 신약심사 자동화), K-바이오 혁신, 허가 기간 단축(420일→240일) 등 국정과제와 연계된 핵심 사업</li>
+                        <li>심사관의 단순·반복 업무 자동화, 대용량 심사자료 AI 분석, 맥락 인지형 에이전트 도입 등을 통해 허가·심사 효율성 및 신뢰성 향상</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 5,076,000,000원 (부가세 포함, 약 50.76억 원) / 상용 SW는 분리 발주로 별도 구매</li>
+                        <li><strong>사업 기간</strong>: 계약일로부터 300일(약 10개월)</li>
+                        <li><strong>사업 범위</strong>: ① AI 기반 대국민·산업지원 서비스 확대(민원지원, AI상담, 전자서식) / ② 지능형 허가·심사 도구 2세대 구축(AI기본도구, AI심사도구, 지능형 분석, 심사기준) / ③ 허가·심사 맞춤형 AI 인프라 구축(디지털 표준화, 데이터셋, AI모델 v2.0, GPU 인프라)</li>
+                        <li><strong>계약 방법</strong>: 일반경쟁입찰(조달청), 협상에 의한 계약 / 기술평가(90%) + 가격평가(10%)</li>
+                        <li><strong>주요 일정</strong>: 사업 공고 → 착수보고회 → 중간보고회 → 완료보고회 → 시범 서비스 운영 (총 300일 내 완료) / 감리 3단계(요구정의·설계·종료) 및 상주 감리 병행</li>
+                        <li><strong>인프라 구성</strong>: 국가정보자원관리원 광주센터(WEB/WAS/DB), 대구센터 PPP존(GPU H100 기반 AI 인프라), 과기정통부 첨단 GPU존(AI 모델 학습)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>주관기관</strong>: 식품의약품안전처</li>
+                        <li><strong>담당부서</strong>: 식의약인공지능전환추진단 (정보화담당관)</li>
+                        <li><strong>과장</strong>: 김익상 / TEL: 043-719-4021</li>
+                        <li><strong>사무관</strong>: 이상훈 / TEL: 043-719-4024</li>
+                        <li><strong>주무관(문의처)</strong>: 전규일 / TEL: 043-719-4029 / 043-719-1614</li>
+                        <li><strong>이메일</strong>: RFP 내 별도 명시 없음 (입찰공고문 참조)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[핵심 기술 요구사항]</strong>
+                            <ul>
+                                <li>120B+급 의약품 버티컬 AI 모델 v2.0 구축: LG Exaone 모델 기반 베이스 모델 업그레이드 및 파인튜닝, AI 플래너·심층 멀티턴·비전 AI-OCR 적용</li>
+                                <li>AI 심사도구: 자료제출의약품 등 15종 검토서 초안 자동 작성, AI 검토의견 생성, 글로벌 표준(WHO 영문) 검토서 생성</li>
+                                <li>지능형 에이전트 서비스: 맥락 인지형 멀티턴 대화, 심사 핀보드, 문구 관리 등 심사관 개인 맞춤형 지원</li>
+                                <li>AI 평가 분석 도구 15종(생동성 시험 관련), 지능형 품목대장·심사대장 구축</li>
+                                <li>학습/평가/RAG 데이터셋 구축: CTD 자료, 기 허가 검토서, 해외 약전·가이드라인 등 디지털 전환</li>
+                                <li>GPU 인프라: 대구 PPP존 GPU H100 기반 AI 서빙 환경 구축, Kubernetes 기반 Pod 자동 확장, MSA 구성</li>
+                                <li>광주 국가정보자원관리원 WEB/WAS/DB 성능 최적화, 광주↔대구 연계 운영</li>
+                                <li>전자정부 표준프레임워크 적용, JAVA/Python 개발언어 사용, Oracle DBMS 운영(기존 환경 유지)</li>
+                                <li>보안: SSO 연동, 개인정보보호법 준수, 시큐어코딩, 모의해킹, VPN 연동 등</li>
+                            </ul>
+                        </li>
+                        <li><strong>[구매 명시 S/W - 분리발주 대상]</strong>
+                            <ul>
+                                <li><strong>웹한글 기안기 v2.0 (한글로폼 v2.0)</strong>: 1식 (광주센터 웹기안기 WAS 이중화 구성에 활용, 기 구축된 1식 외 추가 도입 예정)</li>
+                                <li>※ RFP 본문에 "상용 SW는 분리 발주로 구매" 명시. 위 웹기안기 외 추가 상용 SW 목록은 조달쇼핑몰 등 별도 발주 예정으로 RFP 내 구체적 품목·수량 미명시</li>
+                                <li>기존 운영 중인 Oracle DBMS (내부 운영 DB 2식, Oracle RAC 2식, HA용SW 2식, 개발 DB 1식, DB암호화 2식)는 현행 유지 항목으로 확인됨</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 전체에 Red Hat 상용 제품명(RHEL, OpenShift, Ansible, JBoss EAP 등) 미명시</strong>: 도입·납품·유지보수 대상으로 Red Hat 제품이 단 한 건도 명시되지 않음</li>
+                        <li><strong>상용 SW 분리발주</strong>: "상용 SW는 분리 발주로 구매" 명시되어 있으나, 분리발주 대상 SW 목록에 Red Hat 제품 없음. 웹기안기(한글로폼) 1식만 확인</li>
+                        <li><strong>OS 환경: Linux 서버(x86) 명시, 특정 배포판 미지정</strong>: 광주·대구센터 모두 "Linux 서버(x86)"로만 표기되어 특정 OS 배포판이 고정되지 않았으나, 기존 국가정보자원관리원 운영 환경상 RHEL이 아닐 가능성 높음 (경쟁 환경)</li>
+                        <li><strong>AI 모델: LG Exaone 명시</strong>: 의약품 특화 AI 모델의 베이스 모델로 "LG Exaone 4.5 VL" 및 "LG Exaone 모델"이 명시되어, OpenShift AI / RHEL AI 제안 여지 제한</li>
+                        <li><strong>DB: Oracle DBMS 기존 운영 환경</strong>: 광주센터 운영 DB가 Oracle DBMS + Oracle RAC로 구성되어 있으며, 본 사업은 이를 유지하는 방향으로 진행됨</li>
+                        <li><strong>순수 SI·개발 용역 사업</strong>: 본 사업의 핵심은 AI 시스템 구축 용역이며, Red Hat 상용 제품의 신규 도입·구독 갱신·증설 항목이 확인되지 않음</li>
+                        <li><strong>JBoss/WildFly 등 미들웨어 미명시</strong>: WAS 서버는 Linux 서버(x86) 위에 구성되나, JBoss EAP 또는 WildFly 등 특정 WAS 제품명 미명시</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 내 Red Hat 제품명 명시 없음</strong>: RHEL, OpenShift, Ansible, JBoss EAP, Satellite 등 Red Hat 상용 제품이 RFP 어디에도 명시되지 않음</li>
+                        <li><strong>Linux 서버 환경 (OS 미지정)</strong>: 광주·대구 국가정보자원관리원의 WEB/WAS/DB 서버가 모두 "Linux 서버(x86)"로 명시되어 있어, OS 배포판이 확정되지 않음. 이론적으로 RHEL 제안 여지 존재하나, 국가정보자원관리원 표준 환경상 실현 가능성 낮음</li>
+                        <li><strong>Kubernetes(K8s) 기반 GPU 인프라</strong>: 대구 PPP존에서 "쿠버네티스(K8s) 기반의 서빙 Pod 자동 확장 구성" 요구. OpenShift Container Platform(OCP) 제안 가능성이 존재하나, CSP/MSP 업체와 계약하는 클라우드 네이티브 환경으로 Red Hat 직접 제안 어려움</li>
+                        <li><strong>MSA 아키텍처 요구</strong>: "MSA(MicroService Architecture) 형태로 구성"을 명시하여, OpenShift 기반 컨테이너 플랫폼 제안 여지 있음 (실현 가능성은 낮음)</li>
+                        <li><strong>Ansible 자동화 제안 여지</strong>: 대규모 AI 인프라 구성 및 모델 배포·관리 자동화 측면에서 Ansible Automation Platform 제안 여지 존재하나, RFP에 명시 없음</li>
+                        <li><strong>결론</strong>: Red Hat 상용 제품이 도입 품목으로 명시되지 않았고, AI 모델(LG Exaone), DB(Oracle), 인프라(국가정보자원관리원 CSP/MSP)가 특정되어 있어 실질적인 Red Hat 제품 제안 기회는 매우 제한적임. 분리발주 SW 목록에도 Red Hat 제품 없음. 적극적인 영업 활동보다는 SI 파트너를 통한 간접 접근 또는 차기 사업(3차, 유지보수) 모니터링 권장</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
