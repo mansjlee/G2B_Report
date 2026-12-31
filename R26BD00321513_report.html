@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>R26BD00321513 분석 리포트</title>
+    <link rel="stylesheet" href="https://mansjlee.github.io/G2B_Report/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>기술보증기금_전자보증 플랫폼 고도화 2단계 구축 - 분석 리포트</h2>
+        
+        <table>
+            <tr>
+                <th>레드햇 제안 가능성</th>
+                <td id="AI-summary"><font color="orange"><strong>낮음</strong><br>S/W 납품 없는 SI 구축 용역</font></td>
+            </tr>
+            <tr>
+                <th>사업 개요 및 목적</th>
+                <td>
+                    <ul>
+                        <li>기술보증기금이 추진하는 전자보증 플랫폼 고도화 사업의 2단계 구축 사업으로, 1단계에서 구축한 차세대 ESB 기반 전자보증 플랫폼을 全기관(기존 21개 + 신규 2개)으로 확대 전환하는 것이 핵심 목표</li>
+                        <li>기존 외부 중계기관(eCross)에 의존하던 B2B 연계 기능을 자체 Gateway로 내재화하여 운영 안정성 및 보안성 강화</li>
+                        <li>파일 송수신 기능 확대 및 통합 모니터링 환경 보완을 통해 대외 연계 서비스의 유연성·확장성 확보 및 디지털 금융 허브 기반 마련</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>주요 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>사업 예산</strong>: 576백만원 이내 (부가가치세 포함) — H/W·S/W 등 자산취득비 141백만원 이내, 시스템 구축 인건비 435백만원 이내</li>
+                        <li><strong>사업 기간</strong>: 계약일로부터 9개월 이내</li>
+                        <li><strong>사업 범위</strong>: ① ESB 기반 대외기관 연계 확대(잔여 21개 기관 전환 + 신규 2개 기관 추가), ② B2B 자체 중계 Gateway 구축, ③ 파일 송수신 기능 추가, ④ APIG 연계 개발, ⑤ 통합 모니터링 기능 개선, ⑥ 전자보증 서비스데스크 운영</li>
+                        <li><strong>계약 방식</strong>: 협상에 의한 계약 / 제한경쟁입찰(공동수급 불허, 하도급 가능) / 중소 소프트웨어사업자만 참여 가능(20억 미만)</li>
+                        <li><strong>주요 일정</strong>: M~M+9 (시스템 분석·설계 → B2B G/W 구축 → 全기관 전환 및 테스트 → 신규기관 개발 → 데이터 이관 → 오픈 및 안정화)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>담당자 정보</th>
+                <td>
+                    <ul>
+                        <li><strong>수요기관</strong>: 기술보증기금 (KIBO)</li>
+                        <li><strong>담당부서</strong>: ICT운영센터</li>
+                        <li><strong>담당자 1</strong>: 이상신 팀장 / 전화: 051-606-7060 / 이메일: ss0515@kibo.or.kr</li>
+                        <li><strong>담당자 2</strong>: 구경인 차장 / 전화: 051-606-7061 / 이메일: 2390@kibo.or.kr</li>
+                        <li><strong>제안 관련 문의</strong>: ICT운영센터 차장 구경인 (051-606-7061)</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>핵심 요구사항</th>
+                <td>
+                    <ul>
+                        <li><strong>[기능 요구사항]</strong>
+                            <ul>
+                                <li>SFR-002: 1단계 시범기관 3개를 제외한 잔여 대외기관 21개 ESB 기반 연계체계 전환 완료 + 신규 2개 기관 추가 연계 구축</li>
+                                <li>SFR-003: ESB 기반 파일 송수신 기능 구현(오류처리, 재전송, 무결성 검증 포함)</li>
+                                <li>SFR-004: 전자보증 전문·파일 연계 표준화 적용 확대</li>
+                                <li>SFR-005: ESB 솔루션을 활용한 B2B 전문 중계 Gateway 구축(다자간 중계, 오류처리, 운영관리 기능 포함)</li>
+                                <li>SFR-006: API Gateway 기능 개발(연계 이력관리, 오류처리, 보안기능 적용)</li>
+                                <li>SFR-007: 기존 통합모니터링 기능 개선 및 신규 기능(B2B 중계, 파일 송수신) 연동</li>
+                                <li>SFR-008: 전자보증 서비스데스크 운영(문의 접수·처리, 이력 관리)</li>
+                            </ul>
+                        </li>
+                        <li><strong>[시스템 장비 구성]</strong>: ECR-001 — 현행 시스템 및 인프라 환경 분석 후 호환성 확보, 납품 제품 무상 하자보수(H/W 3년, S/W 1년), CC인증·보안적합성 검증 제품 필수, VPN 기반 네트워크 연계환경 구성</li>
+                        <li><strong>[보안 요구사항]</strong>: 국가정보보안기본지침 준수, 소프트웨어 개발보안(시큐어코딩), 개인정보 보호(SHA-256 이상 암호화), CC인증 정보보호제품 도입, 보안취약점 점검 및 조치</li>
+                        <li><strong>[구매 명시 S/W]</strong>: RFP 본문 및 하도급 계획서 양식에 "상용소프트웨어" 항목이 존재하나, <strong>통합발주·조달 대상으로 명시된 구체적인 상용 S/W 품목은 없음</strong>. 단, 1단계 도입분 ESB Agent 라이선스(32식 이내 잔여 수량) 활용이 명시되어 있으며, 신규 S/W 구매는 필요 시 과업 변경 절차를 통해 추진하도록 명시되어 있음</li>
+                        <li><strong>[기술 환경]</strong>: JDK 버전 호환성 고려, RDBMS, Java, RESTful API, XML/JSON, ESB 솔루션(기 도입), VPN, Linux 계열 서버 운영체제 등 활용</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>불가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>S/W 신규 구매 품목 미명시</strong>: 본 RFP는 주로 SI 구축 용역(인건비 435백만원) 중심이며, 자산취득비(141백만원)가 포함되어 있으나 구체적인 S/W 납품 품목이 명시되지 않음. 1단계 도입 ESB Agent 잔여 라이선스를 재활용하는 방식으로 추진</li>
+                        <li><strong>Red Hat 상용 제품 미언급</strong>: RFP 전체에 걸쳐 RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 상용 제품명이 단 한 차례도 명시되지 않음</li>
+                        <li><strong>기존 운영 인프라 비공개</strong>: H/W 및 S/W 현황(시스템 구성도 포함)은 보안상 이유로 RFP에 기재하지 않고, 보안서약서 제출 후 담당자 입회 하에 열람 가능하도록 처리되어 현행 환경 파악 불가</li>
+                        <li><strong>특정 운영 플랫폼 지정 없음</strong>: 기술적용계획표에 "Linux", "Windows Server", "UNIX" 등 범용 항목만 나열되어 있으며, RHEL 등 특정 배포판이 지정되지 않음</li>
+                        <li><strong>중소기업 전용 사업</strong>: 20억 미만 사업으로 대기업·중견기업 참여 제한. Red Hat이 직접 입찰 불가하며, SI 파트너를 통한 간접 제안도 중소 SW사업자로 한정되어 채널 활용에 제약 있음</li>
+                        <li><strong>경쟁·대체 제품 명시 없으나 RH 도입 필요성도 없음</strong>: Ubuntu, Rocky Linux, VMware 등 경쟁 제품도 명시되지 않았으나, 사업 성격상 기존 1단계 구축 인프라 활용이 원칙이므로 신규 OS·플랫폼 도입 가능성 매우 낮음</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th>Red Hat 제안 <br>가능 요소</th>
+                <td>
+                    <ul>
+                        <li><strong>RFP 내 Red Hat 상용 제품 명시 없음</strong>: RHEL, OpenShift, Ansible, JBoss EAP 등 Red Hat 제품이 도입·납품·유지보수 대상으로 명시된 사례 없음</li>
+                        <li><strong>Linux 서버 환경 활용 가능성(제한적)</strong>: 기술적용계획표에 "Linux" 항목이 포함되어 있어 이론적으로 RHEL 제안 여지가 있으나, 1단계 기구축 인프라 활용이 원칙이므로 신규 OS 도입 가능성은 매우 낮음</li>
+                        <li><strong>자산취득비 141백만원 존재</strong>: H/W·S/W 등 자산취득비 항목이 별도 편성되어 있어 소규모 S/W 도입 가능성은 열려 있으나, 현재 RFP 상 구체적인 품목이 지정되지 않아 실질적 기회로 보기 어려움</li>
+                        <li><strong>ESB·API Gateway·컨테이너 아키텍처 연관성</strong>: ESB 솔루션, B2B Gateway, API Gateway 등의 미들웨어·통합 플랫폼 영역은 Red Hat의 AMQ, Fuse, 3scale API Management 등과 기술 연관성이 있으나, RFP에서 특정 제품을 지정하지 않아 직접 연결 어려움</li>
+                        <li><strong>종합 평가</strong>: 본 사업은 1단계 기구축 ESB 플랫폼의 연속 SI 용역으로, Red Hat 상용 제품의 신규 도입·납품 기회가 명시되지 않음. 판정 규칙상 "S/W 납품·구독 항목 없음 + Red Hat 제품명 미명시"에 해당하여 <strong>낮음</strong>으로 판정</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
